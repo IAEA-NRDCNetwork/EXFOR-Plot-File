@@ -13,3 +13,4 @@ Seq. Update date/time           Trans(N1) Trans(N2)  Centre Tape
   11 2026-12-14 18:18:30.900316 2325      20261211   NEADB  trans/trans.2325
   12 2026-12-14 19:00:04.104735 O101      20261211   NEADB  trans/trans.o101
   13 2026-12-22 13:17:26.049619 B038      20261221   NDS    trans/trans.b038
+  14 2026-12-22 13:20:42.874581 S036      20261222   CNDC   trans/trans.s036

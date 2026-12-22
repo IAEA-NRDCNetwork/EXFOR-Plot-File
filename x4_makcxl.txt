@@ -222701,6 +222701,8 @@
  S0013.004   Y006  a      Mn55   2n     Co57    sig     mon excfun    1.49E+07  2.65E+07     8         -         - -   - -         - 1990 Long Xianguan
  S0013.005   Y006  a      Mn55   na     Mn54    sig     mon excfun    2.05E+07  2.65E+07     5         -         - -   - -         - 1990 Long Xianguan
  S0014.002   Y006  d      W186   p      W187    sig     mon excfun    6.30E+06  1.57E+07    14         -         - -   - -         - 1981 Tao Zhenlan
+ S0014.002   Y006  d      W186   p      W187    sig     mon excfun    6.30E+06  1.57E+07    14         -         - -   - -         - 1981 Tao Zhenlan
+ S0014.003   S036  d      W186   2n     Re186g  sig     mon excfun    7.00E+06  1.57E+07    10         -         - -   - -         - 1981 Tao Zhenlan
  S0014.003   Y006  d      W186   2n     Re186   sig     mon excfun    7.00E+06  1.57E+07    10         -         - -   - -         - 1981 Tao Zhenlan
  S0015.002   S017  d      Fe54   x      Mn52g   sigc    mon excfun    6.40E+06  1.57E+07    17         -         - -   - -         - 1984 Tao Zhenlan
  S0015.003   Y006  d      Fe54   n      Co55    sig     mon excfun    6.40E+06  1.57E+07    20         -         - -   - -         - 1984 Tao Zhenlan
@@ -223218,8 +223220,11 @@
  S0199.005   S023  Ca40   Lu175  x      Ac212   sig     mon excfun    1.93E+08  1.93E+08     1         -         - -   - -         - 2014 Huabin Yang
  S0199.006   S023  Ca40   Lu175  3n     Pa212   sig     mon excfun    1.93E+08  1.93E+08     1         -         - -   - -         - 2014 Huabin Yang
  S0200.002   S021  C      Pb     x      -       sig     mon nucdis     39088.9   83206.9     4 0.000E+00         - -   - -         - 2014 Ge
+ S0200.002   S036  C12    Pb     x      -       sig     mon nucdis     39088.9   83206.9     4 4.800E+09         - -   - -         - 2014 Ge
  S0200.003   S021  C      Pb     x      -       sig     mon nucdis     25054.9   81202.9     6 0.000E+00         - -   - -         - 2014 Ge
+ S0200.003   S036  C12    Pb     x      -       sig     mon nucdis     25054.9   81202.9     6 4.800E+09         - -   - -         - 2014 Ge
  S0200.004   S021  C      Pb     x      -       sigc    mon nucdis     12028.9   83205.9    22 0.000E+00         - -   - -         - 2014 Ge
+ S0200.004   S036  C12    Pb     x      -       sigc    mon nucdis     12028.9   83205.9    22 4.800E+09         - -   - -         - 2014 Ge
  S0201.002   S021  Be9    Ta181  5n     Ir185   sig     mon excfun    4.35E+07  5.03E+07     7         -         - -   - -         - 2014 Zhang
  S0201.003   S021  Be9    Ta181  4n     Ir186   sig     mon excfun    3.65E+07  5.03E+07    12         -         - -   - -         - 2014 Zhang
  S0201.004   S021  Be9    Ta181  3n     Ir187   sig     mon excfun    3.53E+07  5.03E+07    13         -         - -   - -         - 2014 Zhang
@@ -223395,6 +223400,7 @@
  S0234.002.2 S030  Be9    Y89    4n     Tc94m   sig     mon excfun    4.59E+07  5.01E+07     5         -         - -   - -         - 2020 Li
  S0239.002   S033  He6    Si28   non    -       sig     mon excfun    1.21E+08  2.19E+08     6         -         - -   - -         - 2002 Chen Zhi-Qiang
  S0240.002   S033  p      Si     el     Si      adxl    mon excfun    1.30E+06  2.20E+06    48         -         - L 160 -         - 2002 Li Gong-Ping
+ S0244.004   S036  C12    C12    3a     C12     sig     mon excfun    2.13E+07  4.22E+07    15         -         - -   - -         - 2022 Wang
  S0247.002   S033  Li7    B11    el     B11     adxc    mon angdisc    15.5300   79.3200    23 1.330E+07         - -   - -         - 2013 Yang Lei
  S0247.002   S033  Li7    B11    el     B11     adxc    mon angdisc    18.6300   64.4500    16 9.850E+06         - -   - -         - 2013 Yang Lei
  S0247.002   S033  Li7    B11    el     B11     adxc    mon angdisc    18.7900   82.8200    23 1.830E+07         - -   - -         - 2013 Yang Lei
@@ -223434,6 +223440,8 @@
  S0270.005   S031  p      Cu     x      Cu64    sig     mon excfun    1.44E+07  1.84E+07     4         -         - -   - -         - 2021 Liu
  S0270.006   S031  p      Cu     x      Zn62    sig     mon excfun    1.44E+07  1.84E+07     4         -         - -   - -         - 2021 Liu
  S0270.007   S031  p      Cu     x      Zn65    sig     mon excfun    9.15E+06  1.84E+07     7         -         - -   - -         - 2021 Liu
+ S0275.002   S036  Na23   Ca40   el     Ca40    adxc    mon angdisc    26.6780   49.7400    16 8.280E+07         - -   - -         - 2021 Wei Nan
+ S0275.003   S036  Na23   Ca40   el     Ca40    adxc    mon angdisc    12.5900   55.7540    29 8.390E+07         - -   - -         - 2021 Wei Nan
  S0277.002   S031  C16    C      x      C15     sig     mon excfun    3.82E+09  3.82E+09     1         -         - -   - -         - 2021 Sun
  S0277.003   S031  C15    C      x      C14     sig     mon excfun    3.56E+09  3.56E+09     1         -         - -   - -         - 2021 Sun
  S0277.004   S031  C14    C      x      C13     sig     mon excfun    3.29E+09  3.29E+09     1         -         - -   - -         - 2021 Sun
@@ -223456,6 +223464,13 @@
  S0294.002   S035  d      C16    inl    C16     adxc    mon angdisc    32.0800   44.0900     3 4.700E+07 5.450E+06 -   - -         - 2022 Tan
  S0294.002   S035  d      C16    inl    C16     adxc    mon angdisc    32.1500   45.7600     3 4.700E+07 6.890E+06 -   - -         - 2022 Tan
  S0295.003   S032  a      C13    n      O16     sig     mon excfun    3.16E+05  1.53E+06    60         -         - -   - -         - 2022 Gao
+ S0299.002   S036  d      Li7    el     Li7     adxc    mon angdisc    31.1060  167.4540    19 9.050E+06         - -   - -         - 1980 Ye Binqi
+ S0299.004   S036  d      Li7    p      Li8     adxc    mon angdisc    17.5885  154.4800    19 9.050E+06 0.000E+00 -   - -         - 1980 Ye Binqi
+ S0299.004   S036  d      Li7    p      Li8     adxc    mon angdisc    24.6732  155.0650    18 9.050E+06 9.810E+05 -   - -         - 1980 Ye Binqi
+ S0299.005   S036  d      Li7    t      Li6     adxc    mon angdisc    28.2064  153.0380    17 9.050E+06 0.000E+00 -   - -         - 1980 Ye Binqi
+ S0299.005   S036  d      Li7    t      Li6     adxc    mon angdisc    30.1762  120.5950    12 9.050E+06 2.184E+06 -   - -         - 1980 Ye Binqi
+ S0300.003   S036  p      N14    g      O15     sig     mon excfun    9.88E+04  2.37E+05    15         -         - -   - -         - 2025 Chen
+ S0300.007   S036  p      N14    g      O15     sig     mon excfun    9.88E+04  2.37E+05    15         -         - -   - -         - 2025 Chen
  S0301.002   S035  d      N15    el     N15     adxc    mon angdisc    11.3000   64.5000    13 1.500E+07         - -   - -         - 2022 Li
  S0301.003   S035  d      N15    p      N16     adxc    mon angdisc     8.7000   93.2000    22 1.500E+07 1.200E+05 -   - -         - 2022 Li
  S0301.003   S035  d      N15    p      N16     adxc    mon angdisc     8.7000   93.2000    23 1.500E+07 0.000E+00 -   - -         - 2022 Li
@@ -223467,6 +223482,15 @@
  S0322.002   S035  C13    Pb208  el     Pb208   adxc    mon angdisc     4.7594   14.2717    10 3.400E+08         - -   - -         - 2024 Guo Yang
  S0322.003   S035  C14    Pb208  el     Pb208   adxc    mon angdisc     3.4374   18.2303    29 2.940E+08         - -   - -         - 2024 Guo Yang
  S0322.003   S035  C14    Pb208  el     Pb208   adxc    mon angdisc     3.7018   14.2717    11 3.420E+08         - -   - -         - 2024 Guo Yang
+ S0324.002   S036  p      B10    a      Be7     sig     mon excfun    1.20E+05  2.74E+05     6         -         - -   - -         - 2024 Tian
+ S0324.003   S036  p      B10    a      Be7     sig     mon excfun    1.12E+05  2.65E+05     6         -         - -   - -         - 2024 Tian
+ S0327.002   S036  Li7    Pb207  el     Pb207   adxc    mon angdisc    31.4834   89.9367    28 3.919E+07         - -   - -         - 2024 Huang Zhijie
+ S0327.002   S036  Li7    Pb207  el     Pb207   adxc    mon angdisc    41.7584  123.1523    38 3.537E+07         - -   - -         - 2024 Huang Zhijie
+ S0327.002   S036  Li7    Pb207  el     Pb207   adxc    mon angdisc    62.1866  170.3365    50 3.154E+07         - -   - -         - 2024 Huang Zhijie
+ S0327.002   S036  Li7    Pb207  el     Pb207   adxc    mon angdisc    92.4378  170.3365    37 2.772E+07         - -   - -         - 2024 Huang Zhijie
+ S0327.002   S036  Li7    Pb207  el     Pb207   adxc    mon angdisc    93.4372  167.9194    19 2.581E+07         - -   - -         - 2024 Huang Zhijie
+ S0327.002   S036  Li7    Pb207  el     Pb207   adxc    mon angdisc    93.4372  170.3365    20 2.390E+07         - -   - -         - 2024 Huang Zhijie
+ S0327.002   S036  Li7    Pb207  el     Pb207   adxc    mon angdisc   130.9952  170.3365    11 2.198E+07         - -   - -         - 2024 Huang Zhijie
  T0001.002   0000  p      Be9    n      B9      adxc    mon angdisc     0.0000  153.6000    21 1.006E+07 0.000E+00 -   - -         - 1983 Byrd
  T0001.002   0000  p      Be9    n      B9      adxc    mon angdisc     0.0000  153.6500    21 9.170E+06 0.000E+00 -   - -         - 1983 Byrd
  T0001.002   0000  p      Be9    n      B9      adxc    mon angdisc     0.0100  144.5800    22 1.106E+07 0.000E+00 -   - -         - 1983 Byrd
