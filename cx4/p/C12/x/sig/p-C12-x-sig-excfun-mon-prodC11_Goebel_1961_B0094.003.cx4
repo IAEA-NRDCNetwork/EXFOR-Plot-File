@@ -1,13 +1,13 @@
 # EXFOR #         : B0094.003  
-# EXFOR Ver.      : 20011220
-# TRANS #         : 0000
+# EXFOR Ver.      : 20260717
+# TRANS #         : B038
 # Author          : K.Goebel et al.
 # Reference       : Nucl.Phys. 24 (1961) 28
 # DOI             : 10.1016/0029-5582(61)91013-6
 # Quantity        : 12C(p,x)11C independent production cross section
-# REACTION        : 6-C-12(P,X)6-C-11,IND,SIG,,,EXP
+# REACTION        : 6-C-12(P,X)6-C-11,,SIG
 # File ID         : p-C12-x-sig-excfun-mon-prodC11_Goebel_1961_b0094.003
-# File created    : 2026-11-25T14:37:57+0000
+# File created    : 2026-12-22T12:16:05+0000
 #
 # npts            : 1           
 # xmin            :   5.9100E+08

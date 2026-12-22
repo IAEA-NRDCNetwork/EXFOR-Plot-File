@@ -1,13 +1,13 @@
 # EXFOR #         : B0069.004.G
-# EXFOR Ver.      : 20160824
-# TRANS #         : B025
+# EXFOR Ver.      : 20260722
+# TRANS #         : B038
 # Author          : D.R.Sachdev et al.
 # Reference       : Can.J.Chem. 45 (1967) 1149
 # DOI             : 10.1139/v67-193
 # Quantity        : 88Sr(p,3n)86gY cross section
-# REACTION        : 38-SR-88(P,3N)39-Y-86-G,M-,SIG
+# REACTION        : 38-SR-88(P,3N)39-Y-86-G,,SIG
 # File ID         : p-Sr88-3n-sig-excfun-mon-prodY86g_Sachdev_1967_b0069.004.g
-# File created    : 2026-11-25T14:37:57+0000
+# File created    : 2026-12-22T12:15:41+0000
 #
 # npts            : 12          
 # xmin            :   2.9000E+07

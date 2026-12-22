@@ -94953,15 +94953,25 @@
  B0007.005   B034  a      Pu238  f      -       sig     mon excfun    1.99E+07  2.85E+07    23         -         - -   - -         - 1973 Metag
  B0007.006   B034  p      Am241  f      -       sig     mon excfun    8.00E+06  1.60E+07    19         -         - -   - -         - 1973 Metag
  B0009.002   0000  a      V51    n      Mn54    sig     mon excfun    6.60E+06  8.52E+07    45         -         - -   - -         - 1969 Bowman
+ B0009.002   B038  a      V51    n      Mn54    sig     mon excfun    6.60E+06  8.52E+07    45         -         - -   - -         - 1969 Bowman
  B0009.003   0000  a      V51    x      Mn52g   sigc    mon excfun    2.28E+07  1.20E+08    92         -         - -   - -         - 1969 Bowman
+ B0009.003   B038  a      V51    x      Mn52g   sigc    mon excfun    2.28E+07  1.20E+08    92         -         - -   - -         - 1969 Bowman
  B0009.004   0000  a      V51    x      Cr51    sigc    mon excfun    2.94E+07  1.19E+08    79         -         - -   - -         - 1969 Bowman
+ B0009.004   B038  a      V51    x      Cr51    sigc    mon excfun    2.94E+07  1.19E+08    79         -         - -   - -         - 1969 Bowman
  B0009.005   0000  a      V51    x      V48     sigc    mon excfun    5.17E+07  1.19E+08    81         -         - -   - -         - 1969 Bowman
+ B0009.005   B038  a      V51    x      V48     sigc    mon excfun    5.17E+07  1.19E+08    81         -         - -   - -         - 1969 Bowman
  B0009.006   0000  a      V51    x      Sc48    sig     mon excfun    6.09E+07  1.19E+08    63         -         - -   - -         - 1969 Bowman
+ B0009.006   B038  a      V51    x      Sc48    sig     mon excfun    6.09E+07  1.19E+08    63         -         - -   - -         - 1969 Bowman
  B0009.007   0000  a      V51    x      Sc47    sigc    mon excfun    3.23E+07  1.19E+08    72         -         - -   - -         - 1969 Bowman
+ B0009.007   B038  a      V51    x      Sc47    sigc    mon excfun    3.23E+07  1.19E+08    72         -         - -   - -         - 1969 Bowman
  B0009.008   0000  a      V51    x      Sc46g   sig     mon excfun    4.60E+07  1.20E+08    45         -         - -   - -         - 1969 Bowman
+ B0009.008   B038  a      V51    x      Sc46    sig     mon excfun    4.60E+07  1.20E+08    45         -         - -   - -         - 1969 Bowman
  B0009.009   0000  a      V51    3n2a   Sc44m   sig     mon excfun    6.92E+07  1.20E+08    49         -         - -   - -         - 1969 Bowman
+ B0009.009   B038  a      V51    x      Sc44m   sig     mon excfun    6.92E+07  1.20E+08    49         -         - -   - -         - 1969 Bowman
  B0009.010   0000  a      Al27   x      Na22    sigc    mon excfun    4.61E+07  1.17E+08    37         -         - -   - -         - 1969 Bowman
+ B0009.010   B038  a      Al27   x      Na22    sigc    mon excfun    4.61E+07  1.17E+08    37         -         - -   - -         - 1969 Bowman
  B0009.011   0000  a      Al27   x      Na24    sigc    mon excfun    4.60E+07  1.19E+08    93         -         - -   - -         - 1969 Bowman
+ B0009.011   B038  a      Al27   x      Na24    sigc    mon excfun    4.60E+07  1.19E+08    93         -         - -   - -         - 1969 Bowman
  B0010.002   0000  p      Cr50   n      Mn50g   sig     mon excfun    8.59E+06  8.64E+06     9         -         - -   - -         - 1973 McKenna
  B0010.003   0000  p      Cr50   n      Mn50m   sig     mon excfun    8.84E+06  8.96E+06    11         -         - -   - -         - 1973 McKenna
  B0012.002   0000  p      U238   x      Xe122   sigc    mon excfun    1.15E+10  1.15E+10     1         -         - -   - -         - 1973 Yu
@@ -94999,7 +95009,9 @@
  B0012.034   0000  p      U238   x      Cs129   sigc    mon excfun    1.15E+10  1.15E+10     1         -         - -   - -         - 1973 Yu
  B0012.035   0000  p      U238   x      Ba128   sigc    mon excfun    1.15E+10  1.15E+10     1         -         - -   - -         - 1973 Yu
  B0013.002   0000  d      C12    2np    C11     sig     mon excfun    2.33E+09  2.33E+09     1         -         - -   - -         - 1971 Banaigs
+ B0013.002   B038  d      C12    x      C11     sig     mon excfun    2.33E+09  2.33E+09     1         -         - -   - -         - 1971 Banaigs
  B0013.003   0000  d      Al27   x      Na24    sig     mon excfun    2.33E+09  2.33E+09     1         -         - -   - -         - 1971 Banaigs
+ B0013.003   B038  d      Al27   x      Na24    sig     mon excfun    2.33E+09  2.33E+09     1         -         - -   - -         - 1971 Banaigs
  B0014.002   B033  p      U238   x      Ag105   sigc    mon excfun    4.50E+08  4.50E+08     1         -         - -   - -         - 1972 Panontin
  B0014.003   B033  p      U238   x      Ag106m  sig     mon excfun    4.50E+08  4.50E+08     1         -         - -   - -         - 1972 Panontin
  B0014.004   B033  p      U238   x      In109   sigc    mon excfun    4.50E+08  4.50E+08     1         -         - -   - -         - 1972 Panontin
@@ -95047,10 +95059,15 @@
  B0015.012   0000  Ar40   I127   x      Tm154m  sigc    mon excfun    2.64E+08  2.95E+08     4         -         - -   - -         - 1974 Gauvin
  B0015.013   0000  Ar40   I127   x      Tm153g  sigc    mon excfun    2.70E+08  2.97E+08     3         -         - -   - -         - 1974 Gauvin
  B0016.002   B032  p      Cu65   x      Cu64    sig     mon excfun    2.10E+07  8.20E+07    12         -         - -   - -         - 1962 Meghir
+ B0016.002   B038  p      Cu65   x      Cu64    sig     mon excfun    2.10E+07  8.20E+07    12         -         - -   - -         - 1962 Meghir
  B0016.003   B032  p      Al27   x      Na24    sig     mon excfun    2.70E+07  8.65E+07    15         -         - -   - -         - 1962 Meghir
+ B0016.003   B038  p      Al27   x      Na24    sig     mon excfun    2.70E+07  8.65E+07    15         -         - -   - -         - 1962 Meghir
  B0016.005   B032  p      Cu65   x      Cu64    sig     mon excfun    2.10E+07  7.20E+07     9         -         - -   - -         - 1962 Meghir
+ B0016.005   B038  p      Cu65   x      Cu64    sig     mon excfun    2.10E+07  7.20E+07     9         -         - -   - -         - 1962 Meghir
  B0016.006   B032  p      Al27   x      Na24    sig     mon excfun    2.70E+07  8.65E+07    11         -         - -   - -         - 1962 Meghir
+ B0016.006   B038  p      Al27   x      Na24    sig     mon excfun    2.70E+07  8.65E+07    11         -         - -   - -         - 1962 Meghir
  B0016.007   B032  p      Cu65   x      Cu64    sig     mon excfun    2.70E+07  8.65E+07    12         -         - -   - -         - 1962 Meghir
+ B0016.007   B038  p      Cu65   x      Cu64    sig     mon excfun    2.70E+07  8.65E+07    12         -         - -   - -         - 1962 Meghir
  B0017.002   B033  a      Ni60   n      Zn63    sig     mon excfun    1.26E+07  3.92E+07    15         -         - -   - -         - 1950 Ghoshal
  B0017.003   B033  a      Ni60   2n     Zn62    sig     mon excfun    2.00E+07  3.90E+07     8         -         - -   - -         - 1950 Ghoshal
  B0017.004   B033  a      Ni60   x      Cu62    sig     mon excfun    2.28E+07  3.91E+07     7         -         - -   - -         - 1950 Ghoshal
@@ -95279,11 +95296,17 @@
  B0037.002   0000  p      Th232  6n     Pa227   sig     mon excfun    3.87E+07  1.02E+08    16         -         - -   - -         - 1974 Suk
  B0037.003   0000  p      Th232  7n     Pa226   sig     mon excfun    5.02E+07  1.02E+08    16         -         - -   - -         - 1974 Suk
  B0038.002   0000  p      Tm169  3n     Yb167   sig     mon excfun    1.97E+07  4.25E+07    13         -         - -   - -         - 1971 Birattari
+ B0038.002   B038  p      Tm169  3n     Yb167   sig     mon excfun    1.97E+07  4.25E+07    13         -         - -   - -         - 1971 Birattari
  B0038.003   0000  p      Tm169  4n     Yb166   sig     mon excfun    3.06E+07  4.43E+07     8         -         - -   - -         - 1971 Birattari
+ B0038.003   B038  p      Tm169  4n     Yb166   sig     mon excfun    3.06E+07  4.43E+07     8         -         - -   - -         - 1971 Birattari
  B0038.004   B032  p      Ta181  x      W179g   sigc    mon excfun    1.76E+07  4.42E+07    14         -         - -   - -         - 1971 Birattari
+ B0038.004   B038  p      Ta181  3n     W179    sig     mon excfun    1.76E+07  4.42E+07    14         -         - -   - -         - 1971 Birattari
  B0038.005   B032  p      Ta181  4n     W178    sig     mon excfun    2.80E+07  4.42E+07     8         -         - -   - -         - 1971 Birattari
+ B0038.005   B038  p      Ta181  4n     W178    sig     mon excfun    2.80E+07  4.42E+07     8         -         - -   - -         - 1971 Birattari
  B0038.006   0000  p      Bi209  x      Po207g  sigc    mon excfun    2.01E+07  4.01E+07    11         -         - -   - -         - 1971 Birattari
+ B0038.006   B038  p      Bi209  3n     Po207   sig     mon excfun    2.01E+07  4.01E+07    11         -         - -   - -         - 1971 Birattari
  B0038.007   0000  p      Bi209  4n     Po206   sig     mon excfun    3.00E+07  4.41E+07     6         -         - -   - -         - 1971 Birattari
+ B0038.007   B038  p      Bi209  4n     Po206   sig     mon excfun    3.00E+07  4.41E+07     6         -         - -   - -         - 1971 Birattari
  B0040.002   B035  a      Mo92   n      Ru95    sig     mon excfun    1.20E+07  3.00E+07    12         -         - -   - -         - 1974 Graf
  B0040.003   B035  a      Mo100  n      Ru103   sig     mon excfun    1.08E+07  3.00E+07    10         -         - -   - -         - 1974 Graf
  B0040.004   B035  a      Mo92   2n     Ru94    sig     mon excfun    1.90E+07  4.10E+07    17         -         - -   - -         - 1974 Graf
@@ -95322,13 +95345,21 @@
  B0042.012   B025  a      Au197  x      Hg197m  sig     mon excfun    4.17E+07  7.74E+07    24         -         - -   - -         - 1970 Lanzafame
  B0042.013   B025  a      Au197  x      Hg195m  sig     mon excfun    5.67E+07  8.42E+07    39         -         - -   - -         - 1970 Lanzafame
  B0043.002   0000  p      Ti48   n      V48     sig     mon excfun    5.10E+06  1.40E+07    15         -         - -   - -         - 1959 Tanaka
+ B0043.002   B038  p      Ti48   n      V48     sig     mon excfun    5.10E+06  1.40E+07    15         -         - -   - -         - 1959 Tanaka
  B0043.003   0000  p      Ti47   n      V47     sig     mon excfun    4.20E+06  1.40E+07    17         -         - -   - -         - 1959 Tanaka
+ B0043.003   B038  p      Ti47   n      V47     sig     mon excfun    4.20E+06  1.40E+07    17         -         - -   - -         - 1959 Tanaka
  B0043.004   0000  p      V51    n      Cr51    sig     mon excfun    6.70E+06  1.33E+07     8         -         - -   - -         - 1959 Tanaka
+ B0043.004   B038  p      V51    n      Cr51    sig     mon excfun    6.70E+06  1.33E+07     8         -         - -   - -         - 1959 Tanaka
  B0043.005   0000  p      Cr52   n      Mn52    sig     mon excfun    6.40E+06  1.39E+07    11         -         - -   - -         - 1959 Tanaka
+ B0043.005   B038  p      Cr52   n      Mn52    sig     mon excfun    6.40E+06  1.39E+07    11         -         - -   - -         - 1959 Tanaka
  B0043.006   0000  p      Fe56   n      Co56    sig     mon excfun    6.00E+06  1.37E+07    17         -         - -   - -         - 1959 Tanaka
+ B0043.006   B038  p      Fe56   n      Co56    sig     mon excfun    6.00E+06  1.37E+07    17         -         - -   - -         - 1959 Tanaka
  B0043.007   0000  p      Fe57   n      Co57    sig     mon excfun    3.70E+06  1.38E+07    13         -         - -   - -         - 1959 Tanaka
+ B0043.007   B038  p      Fe57   n      Co57    sig     mon excfun    3.70E+06  1.38E+07    13         -         - -   - -         - 1959 Tanaka
  B0043.008   0000  p      Ni61   n      Cu61    sig     mon excfun    4.80E+06  1.41E+07    14         -         - -   - -         - 1959 Tanaka
+ B0043.008   B038  p      Ni61   n      Cu61    sig     mon excfun    4.80E+06  1.41E+07    14         -         - -   - -         - 1959 Tanaka
  B0043.009   0000  p      Ni64   n      Cu64    sig     mon excfun    4.80E+06  1.41E+07    14         -         - -   - -         - 1959 Tanaka
+ B0043.009   B038  p      Ni64   n      Cu64    sig     mon excfun    4.80E+06  1.41E+07    14         -         - -   - -         - 1959 Tanaka
  B0044.002   0000  d      Cu63   p      Cu64    sig     mon excfun    4.00E+06  1.09E+07     8         -         - -   - -         - 1971 Okamura
  B0044.003   0000  d      Cu63   2n     Zn63    sig     mon excfun    6.80E+06  1.09E+07     5         -         - -   - -         - 1971 Okamura
  B0044.004   0000  d      Cu65   p      Cu66    sig     mon excfun    3.40E+06  1.09E+07     5         -         - -   - -         - 1971 Okamura
@@ -95338,19 +95369,33 @@
  B0047.004   0000  p      Ni60   g      Cu61    sig     mon excfun    1.00E+07  2.25E+07     4         -         - -   - -         - 1955 Cohen
  B0047.005   0000  p      Zn64   g      Ga65    sig     mon excfun    8.00E+06  1.10E+07     2         -         - -   - -         - 1955 Cohen
  B0048.002   B029  p      Cu63   n      Zn63    sig     mon excfun    4.22E+06  6.30E+06     9         -         - -   - -         - 1951 Blaser
+ B0048.002   B029  p      Cu63   n      Zn63    sig     mon excfun    4.22E+06  6.30E+06     9         -         - -   - -         - 1951 Blaser
+ B0048.003   B029  p      Cu65   n      Zn65    sig     mon excfun    2.77E+06  6.31E+06    11         -         - -   - -         - 1951 Blaser
  B0048.003   B029  p      Cu65   n      Zn65    sig     mon excfun    2.77E+06  6.31E+06    11         -         - -   - -         - 1951 Blaser
  B0048.004   B029  p      Zn66   n      Ga66    sig     mon excfun    6.06E+06  6.36E+06     3         -         - -   - -         - 1951 Blaser
+ B0048.004   B029  p      Zn66   n      Ga66    sig     mon excfun    6.06E+06  6.36E+06     3         -         - -   - -         - 1951 Blaser
+ B0048.005   B029  p      Zn67   n      Ga67    sig     mon excfun    2.34E+06  6.37E+06    18         -         - -   - -         - 1951 Blaser
  B0048.005   B029  p      Zn67   n      Ga67    sig     mon excfun    2.34E+06  6.37E+06    18         -         - -   - -         - 1951 Blaser
  B0048.006   B029  p      Zn68   n      Ga68    sig     mon excfun    3.38E+06  6.37E+06    15         -         - -   - -         - 1951 Blaser
+ B0048.006   B029  p      Zn68   n      Ga68    sig     mon excfun    3.38E+06  6.37E+06    15         -         - -   - -         - 1951 Blaser
+ B0048.007   B029  p      Ag107  n      Cd107   sig     mon excfun    3.31E+06  6.40E+06    18         -         - -   - -         - 1951 Blaser
  B0048.007   B029  p      Ag107  n      Cd107   sig     mon excfun    3.31E+06  6.40E+06    18         -         - -   - -         - 1951 Blaser
  B0048.008   B029  p      Ag109  n      Cd109   sig     mon excfun    4.17E+06  6.40E+06    13         -         - -   - -         - 1951 Blaser
+ B0048.008   B029  p      Ag109  n      Cd109   sig     mon excfun    4.17E+06  6.40E+06    13         -         - -   - -         - 1951 Blaser
+ B0048.009   B029  p      Cd110  n      In110m  sig     mon excfun    4.52E+06  6.40E+06    12         -         - -   - -         - 1951 Blaser
  B0048.009   B029  p      Cd110  n      In110m  sig     mon excfun    4.52E+06  6.40E+06    12         -         - -   - -         - 1951 Blaser
  B0048.010   B029  p      Cd111  n      In111   sig     mon excfun    3.04E+06  6.40E+06    18         -         - -   - -         - 1951 Blaser
+ B0048.010   B029  p      Cd111  n      In111   sig     mon excfun    3.04E+06  6.40E+06    18         -         - -   - -         - 1951 Blaser
  B0048.011   B029  p      Cd112  x      In112g  sigc    mon excfun    3.14E+06  6.40E+06    18         -         - -   - -         - 1951 Blaser
+ B0048.011   B038  p      Cd112  n      In112   sig     mon excfun    3.14E+06  6.40E+06    18         -         - -   - -         - 1951 Blaser
+ B0048.012   B029  p      Cd114  n      In114m  sig     mon excfun    3.56E+06  6.40E+06    16         -         - -   - -         - 1951 Blaser
  B0048.012   B029  p      Cd114  n      In114m  sig     mon excfun    3.56E+06  6.40E+06    16         -         - -   - -         - 1951 Blaser
  B0048.013   B029  p      Sn117  n      Sb117   sig     mon excfun    3.74E+06  6.39E+06    13         -         - -   - -         - 1951 Blaser
+ B0048.013   B029  p      Sn117  n      Sb117   sig     mon excfun    3.74E+06  6.39E+06    13         -         - -   - -         - 1951 Blaser
  B0048.014   B029  p      Sn120  n      Sb120g  sig     mon excfun    3.56E+06  6.39E+06    14         -         - -   - -         - 1951 Blaser
+ B0048.014   B038  p      Sn120  n      Sb120g  sig     mon excfun    3.56E+06  6.39E+06    14         -         - -   - -         - 1951 Blaser
  B0048.015   B029  p      Sn122  x      Sb122g  sigc    mon excfun    3.74E+06  6.40E+06    13         -         - -   - -         - 1951 Blaser
+ B0048.015   B038  p      Sn122  n      Sb122   sig     mon excfun    3.74E+06  6.40E+06    13         -         - -   - -         - 1951 Blaser
  B0049.002   0000  p      F19    x      F18     sigc    mon excfun    2.15E+07  2.15E+07     1         -         - -   - -         - 1955 Cohen
  B0049.003   0000  p      Na23   x      Na22    sigc    mon excfun    2.15E+07  2.15E+07     1         -         - -   - -         - 1955 Cohen
  B0049.004   B032  p      Mg25   2p     Na24    sig     mon excfun    2.15E+07  2.15E+07     1         -         - -   - -         - 1955 Cohen
@@ -95390,24 +95435,44 @@
  B0051.006   0000  p      Co59   n      Ni59    sig     mon excfun    4.37E+06  6.59E+06     4         -         - -   - -         - 1962 Taketani
  B0051.007   0000  p      Cu63   n      Zn63    sig     mon excfun    4.31E+06  6.56E+06     4         -         - -   - -         - 1962 Taketani
  B0052.002   B029  p      Sc45   n      Ti45    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.002   B029  p      Sc45   n      Ti45    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.003.G B029  p      Cr52   n      Mn52g   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.003.G B038  p      Cr52   n      Mn52g   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.003.M B029  p      Cr52   n      Mn52m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.003.M B038  p      Cr52   n      Mn52m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.004   B029  p      Ni60   n      Cu60    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.004   B029  p      Ni60   n      Cu60    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.005   B029  p      Ni61   n      Cu61    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.005   B029  p      Ni61   n      Cu61    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.006   B029  p      Ni64   n      Cu64    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.006   B029  p      Ni64   n      Cu64    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.007   B029  p      Zn66   n      Ga66    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.007   B029  p      Zn66   n      Ga66    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.008   B029  p      Zn68   n      Ga68    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.008   B029  p      Zn68   n      Ga68    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.009   B029  p      Ga69   n      Ge69    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.009   B029  p      Ga69   n      Ge69    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.010   B029  p      Br79   x      Kr79g   sigc    mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.010   B038  p      Br79   n      Kr79    sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.011   B029  p      Rb87   n      Sr87m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.011   B029  p      Rb87   n      Sr87m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.012.1 B029  p      Y89    x      Zr89g   sigc    mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.012.1 B029  p      Y89    x      Zr89g   sigc    mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.012.M B029  p      Y89    n      Zr89m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.012.M B029  p      Y89    n      Zr89m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.013   B029  p      Zr90   x      Nb90g   sigc    mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.013   B029  p      Zr90   x      Nb90g   sigc    mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.014   B029  p      Ru99   n      Rh99m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.014   B029  p      Ru99   n      Rh99m   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.015   B029  p      Ru101  n      Rh101m  sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.015   B029  p      Ru101  n      Rh101m  sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.016   B029  p      Cd111  n      In111   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.016   B029  p      Cd111  n      In111   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.017   B029  p      Cd114  n      In114m  sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.017   B029  p      Cd114  n      In114m  sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.018   B029  p      Cs133  n      Ba133m  sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.018   B029  p      Cs133  n      Ba133m  sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
+ B0052.019   B029  p      Ce142  n      Pr142   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0052.019   B029  p      Ce142  n      Pr142   sig     mon excfun    1.20E+07  1.20E+07     1         -         - -   - -         - 1955 Blosser
  B0053.002   0000  p      Zn68   n      Ga68    sig     mon excfun    1.00E+07  8.50E+07    10         -         - -   - -         - 1970 McGee
  B0053.003   0000  p      Zn68   2n     Ga67    sig     mon excfun    1.50E+07  8.50E+07    11         -         - -   - -         - 1970 McGee
@@ -95452,12 +95517,19 @@
  B0060.005   0000  p      Zn68   n      Ga68    sig     mon excfun    5.10E+06  1.18E+07    16         -         - -   - -         - 1958 Howe
  B0060.006   0000  p      Cu65   n      Zn65    sig     mon excfun    6.40E+06  1.14E+07     5         -         - -   - -         - 1958 Howe
  B0061.002   0000  p      Sc45   n      Ti45    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
+ B0061.002   B038  p      Sc45   n      Ti45    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
  B0061.003   0000  p      V51    n      Cr51    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
+ B0061.003   B038  p      V51    n      Cr51    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
  B0061.004   0000  p      Mn55   n      Fe55    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
+ B0061.004   B038  p      Mn55   n      Fe55    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
  B0061.005   0000  p      Cu63   n      Zn63    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
+ B0061.005   B038  p      Cu63   n      Zn63    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
  B0061.007   0000  p      Ga69   n      Ge69    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
+ B0061.007   B038  p      Ga69   n      Ge69    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
  B0061.008   0000  p      Ga71   n      Ge71    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
+ B0061.008   B038  p      Ga71   n      Ge71    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
  B0061.009   0000  p      Br79   x      Kr79g   sigc    mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
+ B0061.009   B038  p      Br79   n      Kr79    sig     mon excfun    6.75E+06  6.75E+06     1         -         - -   - -         - 1963 Humes
  B0063.002   B035  p      Cu63   n      Zn63    sig     mon excfun    9.85E+06  9.85E+06     1         -         - -   - -         - 1961 Jones
  B0063.003   B035  p      Cu65   n      Zn65    sig     mon excfun    9.85E+06  9.85E+06     1         -         - -   - -         - 1961 Jones
  B0064.002   B033  p      Sc45   n      Ti45    sig     mon excfun    3.28E+06  6.77E+06    11         -         - -   - -         - 1965 Dell
@@ -95470,33 +95542,60 @@
  B0066.005   0000  p      Cu65   n      Zn65    sig     mon excfun    5.00E+06  1.10E+07     7         -         - -   - -         - 1962 Hansen
  B0066.006   0000  p      Rh103  n      Pd103   sig     mon excfun    5.00E+06  1.00E+07     6         -         - -   - -         - 1962 Hansen
  B0069.002   B025  p      Sr88   n      Y88     sig     mon excfun    7.00E+06  8.50E+07    19         -         - -   - -         - 1967 Sachdev
+ B0069.002   B038  p      Sr88   n      Y88     sig     mon excfun    7.00E+06  8.50E+07    19         -         - -   - -         - 1967 Sachdev
  B0069.003.G B025  p      Sr88   2n     Y87g    sig     mon excfun    1.50E+07  3.30E+07     8         -         - -   - -         - 1967 Sachdev
+ B0069.003.G B038  p      Sr88   2n     Y87g    sig     mon excfun    1.50E+07  3.30E+07     8         -         - -   - -         - 1967 Sachdev
  B0069.003.M B025  p      Sr88   2n     Y87m    sig     mon excfun    1.50E+07  3.30E+07     8         -         - -   - -         - 1967 Sachdev
+ B0069.003.M B038  p      Sr88   2n     Y87m    sig     mon excfun    1.50E+07  3.30E+07     8         -         - -   - -         - 1967 Sachdev
  B0069.003.T B025  p      Sr88   2n     Y87     sig     mon excfun    1.50E+07  3.30E+07     8         -         - -   - -         - 1967 Sachdev
+ B0069.003.T B038  p      Sr88   2n     Y87     sig     mon excfun    1.50E+07  3.30E+07     8         -         - -   - -         - 1967 Sachdev
  B0069.004.G B025  p      Sr88   3n     Y86g    sig     mon excfun    2.90E+07  8.50E+07    12         -         - -   - -         - 1967 Sachdev
+ B0069.004.G B038  p      Sr88   3n     Y86g    sig     mon excfun    2.90E+07  8.50E+07    12         -         - -   - -         - 1967 Sachdev
  B0069.004.M B025  p      Sr88   3n     Y86m    sig     mon excfun    3.30E+07  8.50E+07    11         -         - -   - -         - 1967 Sachdev
+ B0069.004.M B038  p      Sr88   3n     Y86m    sig     mon excfun    3.30E+07  8.50E+07    11         -         - -   - -         - 1967 Sachdev
  B0069.004.T B025  p      Sr88   3n     Y86     sig     mon excfun    2.90E+07  8.50E+07    12         -         - -   - -         - 1967 Sachdev
+ B0069.004.T B038  p      Sr88   3n     Y86     sig     mon excfun    2.90E+07  8.50E+07    12         -         - -   - -         - 1967 Sachdev
  B0069.005.G B025  p      Sr88   4n     Y85g    sig     mon excfun    4.20E+07  8.50E+07     9         -         - -   - -         - 1967 Sachdev
+ B0069.005.G B038  p      Sr88   4n     Y85g    sig     mon excfun    4.20E+07  8.50E+07     9         -         - -   - -         - 1967 Sachdev
  B0069.005.M B025  p      Sr88   4n     Y85m    sig     mon excfun    4.20E+07  8.50E+07     9         -         - -   - -         - 1967 Sachdev
+ B0069.005.M B038  p      Sr88   4n     Y85m    sig     mon excfun    4.20E+07  8.50E+07     9         -         - -   - -         - 1967 Sachdev
  B0069.005.T B025  p      Sr88   4n     Y85     sig     mon excfun    4.20E+07  8.50E+07     9         -         - -   - -         - 1967 Sachdev
+ B0069.005.T B038  p      Sr88   4n     Y85     sig     mon excfun    4.20E+07  8.50E+07     9         -         - -   - -         - 1967 Sachdev
  B0069.006   B025  p      Sr88   5n     Y84g    sig     mon excfun    6.00E+07  8.50E+07     6         -         - -   - -         - 1967 Sachdev
+ B0069.006   B038  p      Sr88   5n     Y84g    sig     mon excfun    6.00E+07  8.50E+07     6         -         - -   - -         - 1967 Sachdev
  B0069.007.G B025  p      Sr88   x      Sr85g   sig     mon excfun    4.20E+07  8.50E+07     8         -         - -   - -         - 1967 Sachdev
+ B0069.007.G B038  p      Sr88   x      Sr85g   sig     mon excfun    4.20E+07  8.50E+07     8         -         - -   - -         - 1967 Sachdev
  B0069.007.M B025  p      Sr88   x      Sr85m   sig     mon excfun    4.20E+07  8.50E+07     8         -         - -   - -         - 1967 Sachdev
+ B0069.007.M B038  p      Sr88   x      Sr85m   sig     mon excfun    4.20E+07  8.50E+07     8         -         - -   - -         - 1967 Sachdev
  B0069.007.T B025  p      Sr88   x      Sr85    sig     mon excfun    4.20E+07  8.50E+07     8         -         - -   - -         - 1967 Sachdev
+ B0069.007.T B038  p      Sr88   x      Sr85    sig     mon excfun    4.20E+07  8.50E+07     8         -         - -   - -         - 1967 Sachdev
  B0069.008   B025  p      Sr88   x      Rb86    sig     mon excfun    3.30E+07  8.50E+07    11         -         - -   - -         - 1967 Sachdev
+ B0069.008   B038  p      Sr88   x      Rb86    sig     mon excfun    3.30E+07  8.50E+07    11         -         - -   - -         - 1967 Sachdev
  B0069.009   B025  p      Sr88   x      Rb84    sig     mon excfun    2.50E+07  8.50E+07    13         -         - -   - -         - 1967 Sachdev
+ B0069.009   B038  p      Sr88   x      Rb84    sig     mon excfun    2.50E+07  8.50E+07    13         -         - -   - -         - 1967 Sachdev
  B0069.010   B025  p      Sr88   x      Rb83    sigc    mon excfun    3.30E+07  8.50E+07    11         -         - -   - -         - 1967 Sachdev
+ B0069.010   B038  p      Sr88   x      Rb83    sigc    mon excfun    3.30E+07  8.50E+07    11         -         - -   - -         - 1967 Sachdev
  B0070.002   B033  p      Cu63   n      Zn63    sig     mon excfun    9.30E+06  9.30E+06     1         -         - -   - -         - 1962 Chackett
  B0070.003   B033  p      Cu65   n      Zn65    sig     mon excfun    9.30E+06  9.30E+06     1         -         - -   - -         - 1962 Chackett
  B0071.002.G B033  p      Cr52   n      Mn52g   sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.002.G B033  p      Cr52   n      Mn52g   sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.002.M B033  p      Cr52   n      Mn52m   sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.002.M B033  p      Cr52   n      Mn52m   sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.002.S B033  p      Cr52   n      Mn52    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.002.S B033  p      Cr52   n      Mn52    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.003   B033  p      Cr52   2n     Mn51    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.003   B033  p      Cr52   2n     Mn51    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.004   B033  p      Cu63   n      Zn63    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.004   B033  p      Cu63   n      Zn63    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.005   B033  p      Cu63   2n     Zn62    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.005   B033  p      Cu63   2n     Zn62    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.006   B033  p      Se77   n      Br77    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.006   B033  p      Se77   n      Br77    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.007   B033  p      Se77   2n     Br76    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.007   B033  p      Se77   2n     Br76    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.008   B033  p      Te124  n      I124    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.008   B038  p      Te124  n      I124    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
+ B0071.009   B033  p      Te124  2n     I123    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0071.009   B033  p      Te124  2n     I123    sig     mon excfun    4.00E+08  4.00E+08     1         -         - -   - -         - 1969 Reuland
  B0072.002   0000  p      Cu65   x      Cu64    sig     mon excfun    1.22E+07  2.35E+07    13         -         - -   - -         - 1954 Cohen
  B0072.004   0000  p      Ag107  x      Ag106g  sig     mon excfun    1.30E+07  2.35E+07    12         -         - -   - -         - 1954 Cohen
@@ -95504,23 +95603,42 @@
  B0072.006   0000  p      Zn64   na     Cu60    sig     mon excfun    1.85E+07  2.35E+07    11         -         - -   - -         - 1954 Cohen
  B0072.007   0000  p      Zn64   a      Cu61    sig     mon excfun    7.10E+06  2.35E+07    17         -         - -   - -         - 1954 Cohen
  B0073.002   B032  p      Cu     x      Co56    sigc    mon excfun    5.23E+07  5.83E+07     7         -         - -   - -         - 1967 Williams
+ B0073.002   B038  p      Cu     x      Co56    sigc    mon excfun    5.23E+07  5.83E+07     7         -         - -   - -         - 1967 Williams
  B0073.003   0000  p      Cu     x      Co57    sig     mon excfun    3.60E+07  5.81E+07    14         -         - -   - -         - 1967 Williams
+ B0073.003   B038  p      Cu     x      Co57    sigc    mon excfun    3.60E+07  5.81E+07    14         -         - -   - -         - 1967 Williams
  B0073.004   0000  p      Cu     x      Ni57    sigc    mon excfun    4.46E+07  5.72E+07    10         -         - -   - -         - 1967 Williams
+ B0073.004   B038  p      Cu     x      Ni57    sig     mon excfun    4.46E+07  5.72E+07    10         -         - -   - -         - 1967 Williams
  B0073.005   0000  p      Cu     x      Co60g   sigc    mon excfun    3.35E+07  5.64E+07     9         -         - -   - -         - 1967 Williams
+ B0073.005   B038  p      Cu     x      Co60    sig     mon excfun    3.35E+07  5.64E+07     9         -         - -   - -         - 1967 Williams
  B0073.006   0000  p      Cu     x      Cu61    sigc    mon excfun    2.00E+07  5.75E+07    19         -         - -   - -         - 1967 Williams
+ B0073.006   B038  p      Cu     x      Cu61    sigc    mon excfun    2.00E+07  5.75E+07    19         -         - -   - -         - 1967 Williams
  B0073.007   0000  p      Cu     x      Zn62    sig     mon excfun    1.55E+07  5.79E+07    21         -         - -   - -         - 1967 Williams
+ B0073.007   B038  p      Cu     x      Zn62    sig     mon excfun    1.55E+07  5.79E+07    21         -         - -   - -         - 1967 Williams
+ B0073.008   B038  p      Cu65   n      Zn65    sig     mon excfun    1.42E+07  2.21E+07     8         -         - -   - -         - 1967 Williams
  B0073.009   0000  p      Cu     x      Co58g   sigc    mon excfun    2.74E+07  5.87E+07    17         -         - -   - -         - 1967 Williams
+ B0073.009   B038  p      Cu     x      Co58    sig     mon excfun    2.74E+07  5.87E+07    17         -         - -   - -         - 1967 Williams
  B0073.010   0000  p      Fe     x      V48     sigc    mon excfun    2.02E+07  6.25E+07    25         -         - -   - -         - 1967 Williams
+ B0073.010   B038  p      Fe     x      V48     sigc    mon excfun    2.02E+07  6.25E+07    25         -         - -   - -         - 1967 Williams
  B0073.011   0000  p      Fe     x      Cr51    sigc    mon excfun    3.19E+07  6.31E+07    14         -         - -   - -         - 1967 Williams
+ B0073.011   B038  p      Fe     x      Cr51    sigc    mon excfun    3.19E+07  6.31E+07    14         -         - -   - -         - 1967 Williams
  B0073.012   0000  p      Fe     x      Mn52    sigc    mon excfun    2.21E+07  6.27E+07    20         -         - -   - -         - 1967 Williams
+ B0073.012   B038  p      Fe     x      Mn52    sigc    mon excfun    2.21E+07  6.27E+07    20         -         - -   - -         - 1967 Williams
  B0073.013   0000  p      Fe     x      Mn54    sig     mon excfun    3.10E+07  6.24E+07    14         -         - -   - -         - 1967 Williams
+ B0073.013   B038  p      Fe     x      Mn54    sig     mon excfun    3.10E+07  6.24E+07    14         -         - -   - -         - 1967 Williams
  B0073.014   0000  p      Fe     x      Fe52g   sigc    mon excfun    3.39E+07  6.07E+07    10         -         - -   - -         - 1967 Williams
+ B0073.014   B038  p      Fe     x      Fe52g   sigc    mon excfun    3.39E+07  6.07E+07    10         -         - -   - -         - 1967 Williams
  B0073.015   0000  p      Fe     x      Co55    sig     mon excfun    1.33E+07  6.03E+07    19         -         - -   - -         - 1967 Williams
+ B0073.015   B038  p      Fe     x      Co55    sig     mon excfun    1.33E+07  6.03E+07    19         -         - -   - -         - 1967 Williams
  B0073.016   0000  p      Fe     x      Co56    sig     mon excfun    7.10E+06  6.28E+07    23         -         - -   - -         - 1967 Williams
+ B0073.016   B038  p      Fe     x      Co56    sig     mon excfun    7.10E+06  6.28E+07    23         -         - -   - -         - 1967 Williams
  B0073.017   0000  p      Al27   x      F18     sigc    mon excfun    4.04E+07  6.01E+07    12         -         - -   - -         - 1967 Williams
+ B0073.017   B038  p      Al27   x      F18     sigc    mon excfun    4.04E+07  6.01E+07    12         -         - -   - -         - 1967 Williams
  B0073.018   0000  p      Al27   x      Be7     sig     mon excfun    6.14E+07  6.14E+07     1         -         - -   - -         - 1967 Williams
+ B0073.018   B038  p      Al27   x      Be7     sig     mon excfun    6.14E+07  6.14E+07     1         -         - -   - -         - 1967 Williams
  B0073.019   0000  p      Al27   x      Na22    sigc    mon excfun    2.98E+07  6.22E+07    19         -         - -   - -         - 1967 Williams
+ B0073.019   B038  p      Al27   x      Na22    sigc    mon excfun    2.98E+07  6.22E+07    19         -         - -   - -         - 1967 Williams
  B0073.020   B032  p      Al27   x      Na24    sigc    mon excfun    3.35E+07  6.12E+07    12         -         - -   - -         - 1967 Williams
+ B0073.020   B038  p      Al27   x      Na24    sig     mon excfun    3.35E+07  6.12E+07    12         -         - -   - -         - 1967 Williams
  B0074.002   0000  p      Cu63   2n     Zn62    sig     mon excfun    1.60E+07  3.30E+07    17         -         - -   - -         - 1972 Greene
  B0074.003   0000  p      Cu65   n      Zn65    sig     mon excfun    1.60E+07  3.28E+07    16         -         - -   - -         - 1972 Greene
  B0076.002   0000  p      Al27   x      Na22    sigc    mon excfun    1.00E+05  1.15E+08    26         -         - -   - -         - 1952 Hintz
@@ -95555,27 +95673,50 @@
  B0079.018   B033  a      Cu65   n      Ga68    sig     mon excfun    7.80E+06  2.56E+07    17         -         - -   - -         - 1963 Bryant
  B0079.019   B033  a      Cu65   na     Cu64    sig     mon excfun    2.04E+07  2.53E+07     3         -         - -   - -         - 1963 Bryant
  B0081.002   B019  p      I127   x      Xe127g  sigc    mon excfun    2.00E+07  8.50E+07    10         -         - -   - -         - 1977 Diksic
+ B0081.002   B038  p      I127   n      Xe127   sig     mon excfun    2.00E+07  8.50E+07    10         -         - -   - -         - 1977 Diksic
  B0081.003   B019  p      I127   x      Xe125g  sigc    mon excfun    2.00E+07  8.50E+07    11         -         - -   - -         - 1977 Diksic
+ B0081.003   B038  p      I127   3n     Xe125   sig     mon excfun    2.00E+07  8.50E+07    11         -         - -   - -         - 1977 Diksic
  B0081.004   B019  p      I127   5n     Xe123   sig     mon excfun    4.50E+07  8.50E+07     8         -         - -   - -         - 1977 Diksic
+ B0081.004   B038  p      I127   5n     Xe123   sig     mon excfun    4.50E+07  8.50E+07     8         -         - -   - -         - 1977 Diksic
  B0081.005   B019  p      I127   6n     Xe122   sig     mon excfun    5.50E+07  8.50E+07     6         -         - -   - -         - 1977 Diksic
+ B0081.005   B038  p      I127   6n     Xe122   sig     mon excfun    5.50E+07  8.50E+07     6         -         - -   - -         - 1977 Diksic
  B0081.006   B019  p      I127   x      I126    sig     mon excfun    2.00E+07  8.50E+07    14         -         - -   - -         - 1977 Diksic
+ B0081.006   B038  p      I127   x      I126    sig     mon excfun    2.00E+07  8.50E+07    14         -         - -   - -         - 1977 Diksic
  B0081.007   B019  p      I127   x      I124    sig     mon excfun    3.00E+07  8.50E+07    12         -         - -   - -         - 1977 Diksic
+ B0081.007   B038  p      I127   x      I124    sig     mon excfun    3.00E+07  8.50E+07    12         -         - -   - -         - 1977 Diksic
  B0083.002   0000  p      Ni     x      Cu61    sig     mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
+ B0083.002   B038  p      Ni     x      Cu61    sig     mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
  B0083.003   0000  p      Ni58   x      Ni56    sigc    mon excfun    1.78E+07  4.47E+07    16         -         - -   - -         - 1978 Michel
+ B0083.003   B038  p      Ni58   x      Ni56    sigc    mon excfun    1.78E+07  4.47E+07    16         -         - -   - -         - 1978 Michel
  B0083.004   0000  p      Ni58   x      Ni57    sigc    mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
+ B0083.004   B038  p      Ni58   x      Ni57    sigc    mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
  B0083.005   0000  p      Ni     x      Co55    sigc    mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
+ B0083.005   B038  p      Ni     x      Co55    sigc    mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
  B0083.006   0000  p      Ni     x      Co56    sig     mon excfun    1.58E+07  4.47E+07    17         -         - -   - -         - 1978 Michel
+ B0083.006   B038  p      Ni     x      Co56    sigc    mon excfun    1.58E+07  4.47E+07    17         -         - -   - -         - 1978 Michel
  B0083.007   0000  p      Ni     x      Co57    sig     mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
+ B0083.007   B038  p      Ni     x      Co57    sigc    mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
  B0083.008   0000  p      Ni     x      Co58g   sigc    mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
+ B0083.008   B038  p      Ni     x      Co58    sig     mon excfun    1.19E+07  4.47E+07    19         -         - -   - -         - 1978 Michel
+ B0083.009   B038  p      Ni     x      Co60    sig     mon excfun    2.37E+07  4.47E+07    12         -         - -   - -         - 1978 Michel
  B0083.010   0000  p      Ni     x      Mn52g   sigc    mon excfun    3.88E+07  4.47E+07     4         -         - -   - -         - 1978 Michel
+ B0083.010   B038  p      Ni     x      Mn52g   sigc    mon excfun    3.88E+07  4.47E+07     4         -         - -   - -         - 1978 Michel
  B0084.002.1 B025  d      Mo92   a      Nb90    sig     mon excfun    3.40E+06  1.27E+07    10         -         - -   - -         - 1977 Randa
+ B0084.002.1 B038  d      Mo92   a      Nb90    sig     mon excfun    3.40E+06  1.27E+07    10         -         - -   - -         - 1977 Randa
  B0084.002.2 B025  d      Mo92   a      Nb90    sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1977 Randa
+ B0084.002.2 B038  d      Mo92   a      Nb90    sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1977 Randa
  B0084.003.1 B025  d      Mo94   a      Nb92m   sig     mon excfun    4.90E+06  1.27E+07     9         -         - -   - -         - 1977 Randa
+ B0084.003.1 B038  d      Mo94   a      Nb92m   sig     mon excfun    4.90E+06  1.27E+07     9         -         - -   - -         - 1977 Randa
  B0084.003.2 B025  d      Mo94   a      Nb92m   sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1977 Randa
+ B0084.003.2 B038  d      Mo94   a      Nb92m   sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1977 Randa
  B0084.004.G B025  d      Mo97   a      Nb95g   sig     mon excfun    3.40E+06  1.27E+07     9         -         - -   - -         - 1977 Randa
+ B0084.004.G B038  d      Mo97   a      Nb95g   sig     mon excfun    3.40E+06  1.27E+07     9         -         - -   - -         - 1977 Randa
  B0084.004.M B025  d      Mo97   a      Nb95m   sig     mon excfun    3.40E+06  1.27E+07     9         -         - -   - -         - 1977 Randa
+ B0084.004.M B038  d      Mo97   a      Nb95m   sig     mon excfun    3.40E+06  1.27E+07     9         -         - -   - -         - 1977 Randa
  B0084.005.1 B025  d      Mo98   a      Nb96    sig     mon excfun    3.40E+06  1.27E+07    10         -         - -   - -         - 1977 Randa
+ B0084.005.1 B038  d      Mo98   a      Nb96    sig     mon excfun    3.40E+06  1.27E+07    10         -         - -   - -         - 1977 Randa
  B0084.005.2 B025  d      Mo98   a      Nb96    sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1977 Randa
+ B0084.005.2 B038  d      Mo98   a      Nb96    sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1977 Randa
  B0085.002   B036  p      Cu     x      Zn63    sig     mon excfun    5.90E+08  5.90E+08     1         -         - -   - -         - 1971 Cline
  B0085.003   B036  p      Cu     x      Cu64    sig     mon excfun    5.90E+08  5.90E+08     1         -         - -   - -         - 1971 Cline
  B0085.004.G B036  p      Cu     x      Co62g   sigc    mon excfun    5.90E+08  5.90E+08     1         -         - -   - -         - 1971 Cline
@@ -95701,14 +95842,23 @@
  B0092.003.1 B029  a      C12    x      B11     sigc    mon excfun    1.30E+08  1.30E+08     1         -         - -   - -         - 1977 Fontes
  B0092.003.2 B029  a      C12    x      B10     sigc    mon excfun    1.30E+08  1.30E+08     1         -         - -   - -         - 1977 Fontes
  B0094.002   0000  p      Al27   x      Na24    sigc    mon excfun    5.91E+08  5.91E+08     1         -         - -   - -         - 1961 Goebel
+ B0094.002   B038  p      Al27   x      Na24    sigc    mon excfun    5.91E+08  5.91E+08     1         -         - -   - -         - 1961 Goebel
  B0094.003   0000  p      C12    x      C11     sig     mon excfun    5.91E+08  5.91E+08     1         -         - -   - -         - 1961 Goebel
+ B0094.003   B038  p      C12    x      C11     sig     mon excfun    5.91E+08  5.91E+08     1         -         - -   - -         - 1961 Goebel
  B0094.004   0000  p      Al27   x      F18     sigc    mon excfun    5.91E+08  5.91E+08     1         -         - -   - -         - 1961 Goebel
+ B0094.004   B038  p      Al27   x      F18     sigc    mon excfun    5.91E+08  5.91E+08     1         -         - -   - -         - 1960 Goebel
  B0095.002   0000  p      C12    x      C11     sig     mon excfun    2.07E+07  5.05E+07     9         -         - -   - -         - 1963 Cumming
+ B0095.002   B038  p      C12    x      C11     sig     mon excfun    2.07E+07  5.05E+07     9         -         - -   - -         - 1963 Cumming
  B0095.003   0000  p      Al27   x      Na24    sigc    mon excfun    3.74E+07  5.06E+07     4         -         - -   - -         - 1963 Cumming
+ B0095.003   B038  p      Al27   x      Na24    sig     mon excfun    3.74E+07  5.06E+07     4         -         - -   - -         - 1963 Cumming
  B0095.004   0000  p      Al27   x      Na22    sigc    mon excfun    2.97E+07  5.06E+07     5         -         - -   - -         - 1963 Cumming
+ B0095.004   B038  p      Al27   x      Na22    sigc    mon excfun    2.97E+07  5.06E+07     5         -         - -   - -         - 1963 Cumming
  B0099.002   0000  d      Mg24   a      Na22    sig     mon excfun    9.00E+05  1.61E+07    33         -         - -   - -         - 1969 Roehm
+ B0099.002   B038  d      Mg24   a      Na22    sig     mon excfun    9.00E+05  1.61E+07    33         -         - -   - -         - 1969 Roehm
  B0099.003   0000  d      Mg26   a      Na24    sig     mon excfun    2.20E+06  1.62E+07    48         -         - -   - -         - 1969 Roehm
+ B0099.003   B038  d      Mg26   a      Na24    sig     mon excfun    2.20E+06  1.62E+07    48         -         - -   - -         - 1969 Roehm
  B0099.004   0000  d      Al27   pa     Na24    sig     mon excfun    1.05E+07  1.61E+07    21         -         - -   - -         - 1969 Roehm
+ B0099.004   B038  d      Al27   pa     Na24    sig     mon excfun    1.05E+07  1.61E+07    21         -         - -   - -         - 1969 Roehm
  B0100.002   0000  p      Ti     x      V48     sig     mon excfun    1.33E+07  4.48E+07    22         -         - -   - -         - 1978 Michel
  B0100.003   0000  p      Ti     x      Sc48    sig     mon excfun    1.91E+07  4.48E+07    18         -         - -   - -         - 1978 Michel
  B0100.004   0000  p      Ti     x      Sc47    sig     mon excfun    1.33E+07  4.48E+07    22         -         - -   - -         - 1978 Michel
@@ -95739,24 +95889,42 @@
  B0105.008   B031  p      Hg202  x      Au193   sig     mon excfun    6.80E+07  8.60E+07     4         -         - -   - -         - 1976 Kantelo
  B0105.009   0000  p      Hg202  x      Au192   sig     mon excfun    7.40E+07  8.60E+07     3         -         - -   - -         - 1976 Kantelo
  B0106.002   0000  p      B11    n      C11     sig     mon excfun    3.65E+07  1.52E+08    13         -         - -   - -         - 1962 Albouy
+ B0106.002   B038  p      B11    n      C11     sig     mon excfun    3.65E+07  1.52E+08    13         -         - -   - -         - 1962 Albouy
  B0106.003   0000  p      V51    n      Cr51    sig     mon excfun    3.18E+07  1.50E+08     9         -         - -   - -         - 1962 Albouy
+ B0106.003   B038  p      V51    n      Cr51    sig     mon excfun    3.18E+07  1.50E+08     9         -         - -   - -         - 1962 Albouy
  B0106.004   0000  p      Cu65   n      Zn65    sig     mon excfun    4.55E+07  1.42E+08     9         -         - -   - -         - 1962 Albouy
+ B0106.004   B038  p      Cu65   n      Zn65    sig     mon excfun    4.55E+07  1.42E+08     9         -         - -   - -         - 1962 Albouy
  B0106.005   0000  p      Sr88   n      Y88     sig     mon excfun    6.92E+07  1.44E+08     6         -         - -   - -         - 1962 Albouy
+ B0106.005   B038  p      Sr88   n      Y88     sig     mon excfun    6.92E+07  1.44E+08     6         -         - -   - -         - 1962 Albouy
  B0106.006   0000  p      La139  x      Ce139g  sigc    mon excfun    3.47E+07  1.28E+08     8         -         - -   - -         - 1962 Albouy
+ B0106.006   B038  p      La139  n      Ce139   sig     mon excfun    3.47E+07  1.28E+08     8         -         - -   - -         - 1962 Albouy
  B0107.002   0000  a      Fe     x      Ni59    sig     mon excfun    7.65E+06  2.44E+07    10         -         - -   - -         - 1978 Yanagita
  B0109.002.1 B027  d      Mo92   n      Tc93m   sig     mon excfun    3.90E+06  1.13E+07     9         -         - -   - -         - 1976 Randa
+ B0109.002.1 B038  d      Mo92   n      Tc93m   sig     mon excfun    3.90E+06  1.13E+07     9         -         - -   - -         - 1976 Randa
  B0109.002.2 B027  d      Mo92   n      Tc93g   sig     mon excfun    3.90E+06  1.13E+07     9         -         - -   - -         - 1976 Randa
+ B0109.002.2 B038  d      Mo92   n      Tc93g   sig     mon excfun    3.90E+06  1.13E+07     9         -         - -   - -         - 1976 Randa
  B0109.003   B027  d      Mo98   n      Tc99m   sig     mon excfun    0.00E+00  1.13E+07    12         -         - -   - -         - 1976 Randa
+ B0109.003   B038  d      Mo98   n      Tc99m   sig     mon excfun    0.00E+00  1.13E+07    12         -         - -   - -         - 1976 Randa
  B0109.004   B027  d      Mo100  n      Tc101   sig     mon excfun    3.90E+06  1.13E+07     9         -         - -   - -         - 1976 Randa
+ B0109.004   B038  d      Mo100  n      Tc101   sig     mon excfun    3.90E+06  1.13E+07     9         -         - -   - -         - 1976 Randa
  B0109.005.1 B027  d      Mo94   2n     Tc94m   sig     mon excfun    8.20E+06  1.13E+07     5         -         - -   - -         - 1976 Randa
+ B0109.005.1 B038  d      Mo94   2n     Tc94m   sig     mon excfun    8.20E+06  1.13E+07     5         -         - -   - -         - 1976 Randa
  B0109.005.2 B027  d      Mo94   2n     Tc94g   sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1976 Randa
+ B0109.005.2 B038  d      Mo94   2n     Tc94g   sig     mon excfun    6.30E+06  1.13E+07     7         -         - -   - -         - 1976 Randa
  B0109.005.3 B027  d      Mo94   2n     Tc94g   sig     mon excfun    6.40E+06  1.27E+07     8         -         - -   - -         - 1976 Randa
+ B0109.005.3 B038  d      Mo94   2n     Tc94g   sig     mon excfun    6.40E+06  1.27E+07     8         -         - -   - -         - 1976 Randa
  B0109.009.1 B027  d      Mo94   n      Tc95g   sig     mon excfun    3.40E+06  4.90E+06     2         -         - -   - -         - 1976 Randa
+ B0109.009.1 B038  d      Mo94   n      Tc95g   sig     mon excfun    3.40E+06  4.90E+06     2         -         - -   - -         - 1976 Randa
  B0109.009.2 B027  d      Mo94   n      Tc95g   sig     mon excfun    0.00E+00  3.90E+06     4         -         - -   - -         - 1976 Randa
+ B0109.009.2 B038  d      Mo94   n      Tc95g   sig     mon excfun    0.00E+00  3.90E+06     4         -         - -   - -         - 1976 Randa
  B0109.010   B027  d      Mo94   n      Tc95m   sig     mon excfun    3.40E+06  4.90E+06     2         -         - -   - -         - 1976 Randa
+ B0109.010   B038  d      Mo94   n      Tc95m   sig     mon excfun    3.40E+06  4.90E+06     2         -         - -   - -         - 1976 Randa
  B0109.011.1 B027  d      Mo95   x      Tc96g   sigc    mon excfun    3.40E+06  4.90E+06     2         -         - -   - -         - 1976 Randa
+ B0109.011.1 B038  d      Mo95   x      Tc96g   sigc    mon excfun    3.40E+06  4.90E+06     2         -         - -   - -         - 1976 Randa
  B0109.011.2 B027  d      Mo95   x      Tc96g   sigc    mon excfun    0.00E+00  5.20E+06     4         -         - -   - -         - 1976 Randa
+ B0109.011.2 B038  d      Mo95   x      Tc96g   sigc    mon excfun    0.00E+00  5.20E+06     4         -         - -   - -         - 1976 Randa
  B0109.012   B027  d      Mo96   n      Tc97m   sig     mon excfun    3.40E+06  3.40E+06     1         -         - -   - -         - 1976 Randa
+ B0109.012   B038  d      Mo96   n      Tc97m   sig     mon excfun    3.40E+06  3.40E+06     1         -         - -   - -         - 1976 Randa
  B0110.002   0000  Ne20   W184   4n     Po200   sig     mon excfun    9.60E+07  1.13E+08     4         -         - -   - -         - 1978 Lagarde
  B0110.003   0000  Ne20   W184   5n     Po199m  sig     mon excfun    9.60E+07  1.25E+08    12         -         - -   - -         - 1978 Lagarde
  B0110.004   0000  Ne20   W184   6n     Po198   sig     mon excfun    1.00E+08  1.62E+08    21         -         - -   - -         - 1978 Lagarde
@@ -95768,17 +95936,29 @@
  B0110.011   0000  Ar40   Dy164  7n     Po197   sig     mon excfun    1.95E+08  2.33E+08    12         -         - -   - -         - 1978 Lagarde
  B0110.012   0000  Ar40   Dy164  8n     Po196   sig     mon excfun    2.06E+08  2.45E+08     8         -         - -   - -         - 1978 Lagarde
  B0111.002   B027  p      Rb85   3n     Sr83    sig     mon excfun    2.17E+07  6.99E+07    21         -         - -   - -         - 1980 Horiguchi
+ B0111.002   B027  p      Rb85   3n     Sr83    sig     mon excfun    2.17E+07  6.99E+07    21         -         - -   - -         - 1980 Horiguchi
+ B0111.003   B033  p      Rb85   4n     Sr82    sig     mon excfun    3.37E+07  6.99E+07    21         -         - -   - -         - 1980 Horiguchi
  B0111.003   B033  p      Rb85   4n     Sr82    sig     mon excfun    3.37E+07  6.99E+07    21         -         - -   - -         - 1980 Horiguchi
  B0111.004   B027  p      Rb85   5n     Sr81    sig     mon excfun    4.90E+07  6.99E+07    15         -         - -   - -         - 1980 Horiguchi
+ B0111.004   B027  p      Rb85   5n     Sr81    sig     mon excfun    4.90E+07  6.99E+07    15         -         - -   - -         - 1980 Horiguchi
  B0111.005.1 B027  p      Rb85   x      Rb81m   sig     mon excfun    4.75E+07  6.99E+07    17         -         - -   - -         - 1980 Horiguchi
+ B0111.005.1 B038  p      Rb85   x      Rb81m   sig     mon excfun    4.75E+07  6.99E+07    17         -         - -   - -         - 1980 Horiguchi
  B0111.005.2 B027  p      Rb85   x      Rb81g   sig     mon excfun    4.66E+07  6.99E+07    18         -         - -   - -         - 1980 Horiguchi
+ B0111.005.2 B038  p      Rb85   x      Rb81g   sig     mon excfun    4.66E+07  6.99E+07    18         -         - -   - -         - 1980 Horiguchi
  B0111.005.3 B027  p      Rb85   x      Rb81    sig     mon excfun    4.66E+07  6.99E+07    18         -         - -   - -         - 1980 Horiguchi
+ B0111.005.3 B038  p      Rb85   x      Rb81    sig     mon excfun    4.66E+07  6.99E+07    18         -         - -   - -         - 1980 Horiguchi
  B0111.006   B027  p      Rb85   x      Rb83    sig     mon excfun    2.17E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
+ B0111.006   B038  p      Rb85   x      Rb83    sig     mon excfun    2.17E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
+ B0111.007   B027  p      Rb85   x      Rb82m   sig     mon excfun    3.84E+07  6.99E+07    21         -         - -   - -         - 1980 Horiguchi
  B0111.007   B027  p      Rb85   x      Rb82m   sig     mon excfun    3.84E+07  6.99E+07    21         -         - -   - -         - 1980 Horiguchi
  B0111.008   B027  p      Rb85   x      Kr79    sigc    mon excfun    4.10E+07  6.99E+07    18         -         - -   - -         - 1980 Horiguchi
+ B0111.008   B027  p      Rb85   x      Kr79    sigc    mon excfun    4.10E+07  6.99E+07    18         -         - -   - -         - 1980 Horiguchi
  B0111.009.1 B027  p      Rb85   x      Rb84m   sig     mon excfun    1.38E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
+ B0111.009.1 B038  p      Rb85   x      Rb84m   sig     mon excfun    1.38E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
  B0111.009.2 B027  p      Rb85   x      Rb84g   sig     mon excfun    1.38E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
+ B0111.009.2 B038  p      Rb85   x      Rb84g   sig     mon excfun    1.38E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
  B0111.009.3 B027  p      Rb85   x      Rb84    sig     mon excfun    1.38E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
+ B0111.009.3 B038  p      Rb85   x      Rb84    sig     mon excfun    1.38E+07  6.99E+07    22         -         - -   - -         - 1980 Horiguchi
  B0112.002   0000  p      U      x      -       sig     mon nucdis     49113.9   49129.9    17 9.760E+07         - -   - -         - 1977 Chan
  B0112.002   0000  p      U      x      -       sig     mon nucdis     49115.9   49127.9    13 5.980E+07         - -   - -         - 1977 Chan
  B0112.002   0000  p      U      x      -       sig     mon nucdis     49115.9   49127.9    13 7.640E+07         - -   - -         - 1977 Chan
@@ -95874,19 +96054,35 @@
  B0123.006   0000  p      U238   x      Ge75    sigc    mon excfun    3.50E+07  8.50E+07    11         -         - -   - -         - 1977 Galinier
  B0123.007   0000  p      U238   x      Ge77    sigc    mon excfun    3.50E+07  8.50E+07    11         -         - -   - -         - 1977 Galinier
  B0123.008   0000  p      U238   x      Ge78    sigc    mon excfun    3.50E+07  8.50E+07    11         -         - -   - -         - 1977 Galinier
+ B0124.002   B038  d      Br     x      Kr79    sig     mon excfun    1.01E+07  8.74E+07    27         -         - -   - -         - 1977 Qaim
  B0124.003   0000  d      Br     x      Kr77    sig     mon excfun    2.46E+07  8.72E+07    27         -         - -   - -         - 1977 Qaim
+ B0124.003   B038  d      Br     x      Kr77    sig     mon excfun    2.46E+07  8.72E+07    27         -         - -   - -         - 1977 Qaim
  B0124.004   0000  d      Br     x      Kr76    sig     mon excfun    4.09E+07  8.74E+07    17         -         - -   - -         - 1977 Qaim
+ B0124.004   B038  d      Br     x      Kr76    sig     mon excfun    4.09E+07  8.74E+07    17         -         - -   - -         - 1977 Qaim
+ B0124.005   B038  d      Br     x      Br77    sig     mon excfun    2.17E+07  8.74E+07    26         -         - -   - -         - 1977 Qaim
+ B0124.006   B038  d      Br     x      Br76    sig     mon excfun    3.69E+07  8.74E+07    20         -         - -   - -         - 1977 Qaim
  B0124.007   0000  d      Br     x      Br75    sigc    mon excfun    5.41E+07  8.74E+07    16         -         - -   - -         - 1977 Qaim
+ B0124.007   B038  d      Br     x      Br75    sigc    mon excfun    5.41E+07  8.74E+07    16         -         - -   - -         - 1977 Qaim
  B0126.002   0000  C12    Bi209  x      At211   sigc    mon excfun    6.25E+07  8.80E+07    16         -         - -   - -         - 1972 Bimbot
+ B0126.002   B038  C12    Bi209  x      At211   sigc    mon excfun    6.25E+07  8.80E+07    16         -         - -   - -         - 1972 Bimbot
  B0126.003   0000  C12    Bi209  x      At210   sigc    mon excfun    6.25E+07  8.80E+07    13         -         - -   - -         - 1972 Bimbot
+ B0126.003   B038  C12    Bi209  x      At210   sigc    mon excfun    6.25E+07  8.80E+07    13         -         - -   - -         - 1972 Bimbot
  B0126.004   0000  C12    Bi209  x      At209   sigc    mon excfun    6.55E+07  8.80E+07    12         -         - -   - -         - 1972 Bimbot
+ B0126.004   B038  C12    Bi209  x      At209   sigc    mon excfun    6.55E+07  8.80E+07    12         -         - -   - -         - 1972 Bimbot
  B0126.005   0000  C12    Au197  x      Tl198g  sigc    mon excfun    7.16E+07  8.78E+07     6         -         - -   - -         - 1972 Bimbot
+ B0126.005   B038  C12    Au197  x      Tl198   sigc    mon excfun    7.16E+07  8.78E+07     6         -         - -   - -         - 1972 Bimbot
  B0126.006   B019  C12    Au197  x      Tl199   sigc    mon excfun    8.00E+07  8.78E+07     4         -         - -   - -         - 1972 Bimbot
+ B0126.006   B038  C12    Au197  x      Tl199   sigc    mon excfun    8.00E+07  8.78E+07     4         -         - -   - -         - 1972 Bimbot
  B0126.007   0000  C12    Au197  x      Tl200   sigc    mon excfun    6.26E+07  8.78E+07    10         -         - -   - -         - 1972 Bimbot
+ B0126.007   B038  C12    Au197  x      Tl200   sigc    mon excfun    6.26E+07  8.78E+07    10         -         - -   - -         - 1972 Bimbot
  B0126.008   0000  C12    Au197  x      Bi201   sigc    mon excfun    6.60E+07  8.78E+07     9         -         - -   - -         - 1972 Bimbot
+ B0126.008   B038  C12    Au197  x      Bi201   sigc    mon excfun    6.60E+07  8.78E+07     9         -         - -   - -         - 1972 Bimbot
  B0126.009   0000  C12    Au197  x      Bi202   sigc    mon excfun    6.60E+07  8.78E+07     8         -         - -   - -         - 1972 Bimbot
+ B0126.009   B038  C12    Au197  x      Bi202   sigc    mon excfun    6.60E+07  8.78E+07     8         -         - -   - -         - 1972 Bimbot
  B0126.010   0000  C12    Au197  x      Bi203g  sigc    mon excfun    6.60E+07  8.78E+07     9         -         - -   - -         - 1972 Bimbot
+ B0126.010   B038  C12    Au197  x      Bi203g  sigc    mon excfun    6.60E+07  8.78E+07     9         -         - -   - -         - 1972 Bimbot
  B0126.011   0000  C12    Au197  x      Bi204   sigc    mon excfun    7.16E+07  8.78E+07     7         -         - -   - -         - 1972 Bimbot
+ B0126.011   B038  C12    Au197  x      Bi204   sigc    mon excfun    7.16E+07  8.78E+07     7         -         - -   - -         - 1972 Bimbot
  B0127.002   0000  p      Li7    n      Be7     sig     mon excfun    2.47E+07  4.47E+07    11         -         - -   - -         - 1977 Schery
  B0127.003   0000  p      Li7    n      Be7     adxl    mon angdisl     0.0000  150.0000    21 4.500E+07         - -   - -         - 1977 Schery
  B0127.003   0000  p      Li7    n      Be7     adxl    mon angdisl     0.0000  150.0000    25 2.480E+07         - -   - -         - 1977 Schery
@@ -96005,6 +96201,7 @@
  B0130.011   B025  p      Zr90   x      Rb83    sig     mon excfun    3.80E+07  8.60E+07     9         -         - -   - -         - 1976 Kantelo
  B0130.012   B025  p      Zr90   x      Rb82m   sig     mon excfun    4.40E+07  8.60E+07     8         -         - -   - -         - 1976 Kantelo
  B0131.002   B019  p      Al27   x      Na24    sigc    mon excfun    4.03E+07  1.00E+08    10         -         - -   - -         - 1978 Hogan
+ B0131.002   B038  p      Al27   x      Na24    sigc    mon excfun    4.03E+07  1.00E+08    10         -         - -   - -         - 1978 Hogan
  B0132.002   0000  Li6    Nd150  x      -       sig     mon nucdis     62147.9   62147.9     1 9.900E+07         - -   - -         - 1978 Fleissner
  B0132.002   0000  Li6    Nd150  x      -       sig     mon nucdis     62148.9   63151.9     9 6.600E+07         - -   - -         - 1978 Fleissner
  B0132.002   0000  Li6    Nd150  x      -       sig     mon nucdis     62148.9   63151.9    10 7.700E+07         - -   - -         - 1978 Fleissner
@@ -96057,22 +96254,40 @@
  B0141.009   0000  N14    B10    p      Na23    sig     mon excfun    6.94E+06  1.80E+07    54         -         - -   - -         - 1978 Wu
  B0141.010   0000  N14    B10    n      Mg23    sig     mon excfun    7.94E+06  1.80E+07    51         -         - -   - -         - 1978 Wu
  B0142.002   0000  d      Al27   x      Be7     sig     mon excfun    2.03E+07  5.17E+07    34         -         - -   - -         - 1970 Martens
+ B0142.002   B038  d      Al27   x      Be7     sig     mon excfun    2.03E+07  5.17E+07    34         -         - -   - -         - 1969 Martens
  B0142.003   0000  d      Al27   x      Na22    sigc    mon excfun    1.83E+07  5.17E+07    36         -         - -   - -         - 1970 Martens
+ B0142.003   B038  d      Al27   x      Na22    sigc    mon excfun    1.83E+07  5.17E+07    36         -         - -   - -         - 1969 Martens
  B0142.004   0000  d      Al27   x      Na24    sigc    mon excfun    1.72E+07  5.17E+07    37         -         - -   - -         - 1970 Martens
+ B0142.004   B038  d      Al27   x      Na24    sigc    mon excfun    1.72E+07  5.17E+07    37         -         - -   - -         - 1969 Martens
  B0142.005   0000  a      Al27   x      Be7     sig     mon excfun    3.13E+07  1.03E+08    72         -         - -   - -         - 1970 Martens
+ B0142.005   B038  a      Al27   x      Be7     sig     mon excfun    3.13E+07  1.03E+08    72         -         - -   - -         - 1969 Martens
  B0142.006   0000  a      Al27   x      Na22    sigc    mon excfun    3.01E+07  1.03E+08    75         -         - -   - -         - 1970 Martens
+ B0142.006   B038  a      Al27   x      Na22    sigc    mon excfun    3.01E+07  1.03E+08    75         -         - -   - -         - 1969 Martens
  B0142.007   0000  a      Al27   x      Na24    sigc    mon excfun    3.13E+07  1.03E+08    74         -         - -   - -         - 1970 Martens
+ B0142.007   B038  a      Al27   x      Na24    sigc    mon excfun    3.13E+07  1.03E+08    74         -         - -   - -         - 1969 Martens
  B0142.008   0000  a      Al27   3p     Mg28    sig     mon excfun    3.57E+07  1.02E+08    35         -         - -   - -         - 1970 Martens
+ B0142.008   B038  a      Al27   3p     Mg28    sig     mon excfun    3.57E+07  1.02E+08    35         -         - -   - -         - 1969 Martens
  B0143.002   0000  d      I127   x      Xe127g  sigc    mon excfun    6.50E+06  8.93E+07    33         -         - -   - -         - 1974 Weinreich
+ B0143.002   B038  d      I127   2n     Xe127   sig     mon excfun    6.50E+06  8.93E+07    33         -         - -   - -         - 1974 Weinreich
  B0143.003   0000  d      I127   x      Xe125g  sigc    mon excfun    2.42E+07  8.92E+07    28         -         - -   - -         - 1974 Weinreich
+ B0143.003   B038  d      I127   4n     Xe125   sig     mon excfun    2.42E+07  8.92E+07    28         -         - -   - -         - 1974 Weinreich
  B0143.004   0000  d      I127   6n     Xe123   sig     mon excfun    4.56E+07  8.67E+07    21         -         - -   - -         - 1974 Weinreich
+ B0143.004   B038  d      I127   6n     Xe123   sig     mon excfun    4.56E+07  8.67E+07    21         -         - -   - -         - 1974 Weinreich
  B0143.005   0000  d      I127   7n     Xe122   sig     mon excfun    6.25E+07  8.90E+07    15         -         - -   - -         - 1974 Weinreich
+ B0143.005   B038  d      I127   7n     Xe122   sig     mon excfun    6.25E+07  8.90E+07    15         -         - -   - -         - 1974 Weinreich
  B0143.006   0000  d      I127   8n     Xe121   sig     mon excfun    7.51E+07  8.92E+07     9         -         - -   - -         - 1974 Weinreich
+ B0143.006   B038  d      I127   8n     Xe121   sig     mon excfun    7.51E+07  8.92E+07     9         -         - -   - -         - 1974 Weinreich
+ B0143.007   B038  d      I127   x      I120    sigc    mon excfun    8.16E+07  8.93E+07     6         -         - -   - -         - 1974 Weinreich
  B0143.008   0000  d      I127   x      I119    sigc    mon excfun    8.78E+07  8.92E+07     2         -         - -   - -         - 1974 Weinreich
+ B0143.008   B038  d      I127   x      I119    sigc    mon excfun    8.78E+07  8.92E+07     2         -         - -   - -         - 1974 Weinreich
  B0143.009   0000  d      I127   x      I126    sig     mon excfun    2.13E+07  8.92E+07    29         -         - -   - -         - 1974 Weinreich
+ B0143.009   B038  d      I127   x      I126    sig     mon excfun    2.13E+07  8.92E+07    29         -         - -   - -         - 1974 Weinreich
  B0143.010   0000  d      I127   x      I124    sig     mon excfun    4.56E+07  8.93E+07    23         -         - -   - -         - 1974 Weinreich
+ B0143.010   B038  d      I127   x      I124    sig     mon excfun    4.56E+07  8.93E+07    23         -         - -   - -         - 1974 Weinreich
  B0143.011   0000  d      I127   x      I123    sig     mon excfun    5.48E+07  8.70E+07    14         -         - -   - -         - 1974 Weinreich
+ B0143.011   B038  d      I127   x      I123    sig     mon excfun    5.48E+07  8.70E+07    14         -         - -   - -         - 1974 Weinreich
  B0143.012   0000  d      I127   x      I121    sig     mon excfun    6.65E+07  8.91E+07    14         -         - -   - -         - 1974 Weinreich
+ B0143.012   B038  d      I127   x      I121    sigc    mon excfun    6.65E+07  8.91E+07    14         -         - -   - -         - 1974 Weinreich
  B0144.002   0000  C12    C12    a      Ne20    sig     mon excfun    4.92E+06  1.18E+07    20         -         - -   - L 1.630E+06 1977 High
  B0144.003   0000  C12    C12    p      Na23    sig     mon excfun    4.92E+06  1.18E+07    20         -         - -   - L 4.390E+05 1977 High
  B0146.003   0000  O16    Ni58   3p     As71    sig     mon excfun    4.40E+07  6.90E+07     6         -         - -   - -         - 1977 Simpson
@@ -96134,9 +96349,13 @@
  B0171.017   B027  p      Br79   x      Br75    sigc    mon excfun    4.00E+07  8.50E+07     7         -         - -   - -         - 1979 Diksic
  B0171.018   B027  p      Br79   x      Br74m   sig     mon excfun    6.00E+07  8.50E+07     4         -         - -   - -         - 1979 Diksic
  B0172.002   B027  a      Au197  n      Tl200   sig     mon excfun    1.80E+07  2.93E+07    11         -         - -   - -         - 1979 Nagame
+ B0172.002   B027  a      Au197  n      Tl200   sig     mon excfun    1.80E+07  2.93E+07    11         -         - -   - -         - 1979 Nagame
+ B0172.003   B027  a      Au197  2n     Tl199   sig     mon excfun    2.05E+07  3.88E+07    15         -         - -   - -         - 1979 Nagame
  B0172.003   B027  a      Au197  2n     Tl199   sig     mon excfun    2.05E+07  3.88E+07    15         -         - -   - -         - 1979 Nagame
  B0172.004.1 B027  a      Au197  3n     Tl198g  sig     mon excfun    2.88E+07  3.80E+07    13         -         - -   - -         - 1979 Nagame
+ B0172.004.1 B038  a      Au197  3n     Tl198g  sig     mon excfun    2.88E+07  3.80E+07    13         -         - -   - -         - 1979 Nagame
  B0172.004.2 B027  a      Au197  3n     Tl198m  sig     mon excfun    2.92E+07  3.88E+07    11         -         - -   - -         - 1979 Nagame
+ B0172.004.2 B038  a      Au197  3n     Tl198m  sig     mon excfun    2.92E+07  3.88E+07    11         -         - -   - -         - 1979 Nagame
  B0174.002   B027  a      Al27   x      Na24    sigc    mon excfun    5.12E+07  1.54E+08    40         -         - -   - -         - 1976 Probst
  B0174.003   B027  a      Al27   x      Na22    sigc    mon excfun    5.12E+07  1.54E+08    40         -         - -   - -         - 1976 Probst
  B0174.004   B027  a      Al27   x      Be7     sig     mon excfun    5.98E+07  1.53E+08    18         -         - -   - -         - 1976 Probst
@@ -96153,61 +96372,117 @@
  B0178.006   B035  h      Mn55   x      Mn54    sig     mon excfun    8.34E+06  3.90E+07    24         -         - -   - -         - 1979 Watanabe
  B0178.007   B035  h      Mn55   2p     Mn56    sig     mon excfun    1.14E+07  3.87E+07    25         -         - -   - -         - 1979 Watanabe
  B0178.008   B035  h      Mn55   x      Cr51    sigc    mon excfun    3.19E+07  3.89E+07     8         -         - -   - -         - 1979 Watanabe
+ B0179.002   B038  Li6    Fe56   x      Ni59    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
  B0179.002.1 0000  Li6    Fe56   x      Ni59    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
  B0179.002.2 0000  Li6    Fe56   x      Ni58    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
  B0179.002.3 0000  Li6    Fe56   x      Ni57    sig     mon excfun    8.41E+07  9.70E+07     2         -         - -   - -         - 1979 Jastrzebski
+ B0179.003   B038  Li6    Fe56   x      Co59    sig     mon excfun    5.52E+07  9.91E+07     5         -         - -   - -         - 1979 Jastrzebski
  B0179.003.1 0000  Li6    Fe56   x      Co59    sig     mon excfun    5.52E+07  9.91E+07     5         -         - -   - -         - 1979 Jastrzebski
  B0179.003.2 0000  Li6    Fe56   x      Co58    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.003.3 0000  Li6    Fe56   x      Co56    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.004   B038  Li6    Fe56   x      Fe58    sig     mon excfun    5.52E+07  9.70E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.004.1 0000  Li6    Fe56   x      Fe58    sig     mon excfun    5.52E+07  9.70E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.004.2 0000  Li6    Fe56   x      Fe57    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.004.3 0000  Li6    Fe56   x      Fe56    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.004.4 0000  Li6    Fe56   x      Fe55    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
  B0179.004.5 0000  Li6    Fe56   x      Fe54    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
  B0179.004.6 0000  Li6    Fe56   x      Fe53    sig     mon excfun    5.52E+07  9.70E+07     4         -         - -   - -         - 1979 Jastrzebski
+ B0179.005   B038  Li6    Fe56   x      Mn55    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.005.1 0000  Li6    Fe56   x      Mn55    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.005.2 0000  Li6    Fe56   x      Mn54    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.005.3 0000  Li6    Fe56   x      Mn53    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
  B0179.005.4 0000  Li6    Fe56   x      Mn52    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.005.5 0000  Li6    Fe56   x      Mn51    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.006   B038  Li6    Fe56   x      Cr54    sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.006.1 0000  Li6    Fe56   x      Cr54    sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.006.2 0000  Li6    Fe56   x      Cr53    sig     mon excfun    5.52E+07  9.91E+07     5         -         - -   - -         - 1979 Jastrzebski
  B0179.006.3 0000  Li6    Fe56   x      Cr52    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
  B0179.006.4 0000  Li6    Fe56   x      Cr51    sig     mon excfun    8.41E+07  9.70E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.006.5 0000  Li6    Fe56   x      Cr50    sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.007   B038  Li6    Fe56   x      V51     sig     mon excfun    8.41E+07  9.70E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.007.1 0000  Li6    Fe56   x      V51     sig     mon excfun    8.41E+07  9.70E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.007.2 0000  Li6    Fe56   x      V50     sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.007.3 0000  Li6    Fe56   x      V49     sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.007.4 0000  Li6    Fe56   x      V47     sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.008   0000  Li6    Fe56   x      Ti48    sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.008   B038  Li6    Fe56   x      Ti48    sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.009   B038  Li6    Fe56   n      Cu61    sig     mon excfun    2.11E+07  3.37E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.009.1 0000  Li6    Fe56   n      Cu61    sig     mon excfun    2.11E+07  3.37E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.009.2 0000  Li6    Fe56   2n     Cu60    sig     mon excfun    1.54E+07  3.37E+07     4         -         - -   - -         - 1979 Jastrzebski
  B0179.010   0000  Li6    Fe56   x      Ni57    sigc    mon excfun    4.68E+07  9.51E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.010   B038  Li6    Fe56   x      Ni57    sigc    mon excfun    4.68E+07  9.51E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.011   B038  Li6    Fe56   2p     Co60    sig     mon excfun    1.54E+07  2.93E+07     3         -         - -   - -         - 1979 Jastrzebski
  B0179.011.1 0000  Li6    Fe56   x      Co60g   sigc    mon excfun    1.54E+07  2.93E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.012   B038  Li6    Fe56   x      Co57    sigc    mon excfun    1.54E+07  9.51E+07    12         -         - -   - -         - 1979 Jastrzebski
  B0179.012.1 0000  Li6    Fe56   x      Co57    sig     mon excfun    1.54E+07  9.51E+07    12         -         - -   - -         - 1979 Jastrzebski
  B0179.012.2 0000  Li6    Fe56   x      Co56    sigc    mon excfun    1.54E+07  9.51E+07    12         -         - -   - -         - 1979 Jastrzebski
  B0179.012.3 0000  Li6    Fe56   x      Co55    sigc    mon excfun    3.37E+07  9.51E+07     9         -         - -   - -         - 1979 Jastrzebski
+ B0179.013   B038  Li6    Fe56   3p     Fe59    sig     mon excfun    3.37E+07  4.68E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.013.1 0000  Li6    Fe56   3p     Fe59    sig     mon excfun    3.37E+07  4.68E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.013.2 0000  Li6    Fe56   x      Cr51    sigc    mon excfun    5.65E+07  9.51E+07     5         -         - -   - -         - 1979 Jastrzebski
  B0179.013.3 0000  Li6    Fe56   x      V48     sigc    mon excfun    7.20E+07  9.51E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.014   B038  Li6    Fe56   x      Mn56    sigc    mon excfun    2.93E+07  9.51E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.014.1 0000  Li6    Fe56   x      Mn56    sigc    mon excfun    2.93E+07  9.51E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.014.2 0000  Li6    Fe56   x      Mn54    sig     mon excfun    1.54E+07  9.51E+07    12         -         - -   - -         - 1979 Jastrzebski
  B0179.015.G 0000  Li6    Fe56   x      Mn52g   sigc    mon excfun    4.16E+07  9.51E+07     8         -         - -   - -         - 1979 Jastrzebski
+ B0179.015.G B038  Li6    Fe56   x      Mn52g   sigc    mon excfun    4.16E+07  9.51E+07     8         -         - -   - -         - 1979 Jastrzebski
  B0179.015.M 0000  Li6    Fe56   x      Mn52m   sigc    mon excfun    4.68E+07  7.20E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.015.M B038  Li6    Fe56   x      Mn52m   sigc    mon excfun    4.68E+07  7.20E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.016   B038  Li6    Fe54   x      Ni57    sigc    mon excfun    9.80E+06  9.40E+07    12         -         - -   - -         - 1979 Jastrzebski
  B0179.016.1 0000  Li6    Fe54   x      Ni57    sigc    mon excfun    9.80E+06  9.40E+07    12         -         - -   - -         - 1979 Jastrzebski
  B0179.016.2 0000  Li6    Fe54   x      Ni56    sigc    mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
+ B0179.017   B038  Li6    Fe54   2p     Co58    sig     mon excfun    9.80E+06  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.017.1 0000  Li6    Fe54   x      Co58g   sigc    mon excfun    9.80E+06  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.017.2 0000  Li6    Fe54   x      Co57    sig     mon excfun    9.80E+06  9.40E+07    12         -         - -   - -         - 1979 Jastrzebski
+ B0179.018   B038  Li6    Fe54   x      Co56    sigc    mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.018.1 0000  Li6    Fe54   x      Co56    sigc    mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.018.2 0000  Li6    Fe54   x      Co55    sigc    mon excfun    9.80E+06  9.40E+07    12         -         - -   - -         - 1979 Jastrzebski
+ B0179.019   B038  Li6    Fe54   x      Fe52g   sigc    mon excfun    5.55E+07  9.40E+07     5         -         - -   - -         - 1979 Jastrzebski
  B0179.019.1 0000  Li6    Fe54   x      Fe52g   sigc    mon excfun    5.55E+07  9.40E+07     5         -         - -   - -         - 1979 Jastrzebski
  B0179.019.2 0000  Li6    Fe54   x      V48     sig     mon excfun    4.46E+07  9.40E+07     5         -         - -   - -         - 1979 Jastrzebski
+ B0179.020   B038  Li6    Fe54   x      Mn54    sig     mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.020.1 0000  Li6    Fe54   x      Mn54    sig     mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.020.2 0000  Li6    Fe54   x      Mn52g   sigc    mon excfun    1.68E+07  9.40E+07    11         -         - -   - -         - 1979 Jastrzebski
  B0179.020.3 0000  Li6    Fe54   x      Mn52m   sig     mon excfun    1.68E+07  7.04E+07     4         -         - -   - -         - 1979 Jastrzebski
+ B0179.021   B038  Li6    Fe54   x      Cr51    sigc    mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.021.1 0000  Li6    Fe54   x      Cr51    sigc    mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
  B0179.021.2 0000  Li6    Fe54   x      Cr49    sigc    mon excfun    7.04E+07  9.40E+07     2         -         - -   - -         - 1979 Jastrzebski
  B0179.021.3 0000  Li6    Fe54   x      Cr48    sigc    mon excfun    9.40E+07  9.40E+07     1         -         - -   - -         - 1979 Jastrzebski
+ B0179.022   B038  Li6    Fe56   x      Ni58    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
+ B0179.023   B038  Li6    Fe56   x      Ni57    sig     mon excfun    8.41E+07  9.70E+07     2         -         - -   - -         - 1979 Jastrzebski
+ B0179.024   B038  Li6    Fe56   x      Co58    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.025   B038  Li6    Fe56   x      Co56    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.026   B038  Li6    Fe56   x      Fe57    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.027   B038  Li6    Fe56   x      Fe56    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.028   B038  Li6    Fe56   x      Fe55    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
+ B0179.029   B038  Li6    Fe56   x      Fe54    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
+ B0179.030   B038  Li6    Fe56   x      Fe53    sig     mon excfun    5.52E+07  9.70E+07     4         -         - -   - -         - 1979 Jastrzebski
+ B0179.031   B038  Li6    Fe56   x      Mn54    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.032   B038  Li6    Fe56   x      Mn53    sig     mon excfun    5.52E+07  9.91E+07     6         -         - -   - -         - 1979 Jastrzebski
+ B0179.033   B038  Li6    Fe56   x      Mn52    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.034   B038  Li6    Fe56   x      Mn51    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.035   B038  Li6    Fe56   x      Cr53    sig     mon excfun    5.52E+07  9.91E+07     5         -         - -   - -         - 1979 Jastrzebski
+ B0179.036   B038  Li6    Fe56   x      Cr52    sig     mon excfun    5.52E+07  9.91E+07     7         -         - -   - -         - 1979 Jastrzebski
+ B0179.037   B038  Li6    Fe56   x      Cr51    sig     mon excfun    8.41E+07  9.70E+07     2         -         - -   - -         - 1979 Jastrzebski
+ B0179.038   B038  Li6    Fe56   x      Cr50    sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.039   B038  Li6    Fe56   x      V50     sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.040   B038  Li6    Fe56   x      V49     sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.041   B038  Li6    Fe56   x      V47     sig     mon excfun    8.41E+07  9.91E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.042   B038  Li6    Fe56   2n     Cu60    sig     mon excfun    1.54E+07  3.37E+07     4         -         - -   - -         - 1979 Jastrzebski
+ B0179.043   B038  Li6    Fe56   x      Co58    sig     mon excfun    1.54E+07  9.51E+07    12         -         - -   - -         - 1979 Jastrzebski
+ B0179.044   B038  Li6    Fe56   x      Co56    sigc    mon excfun    1.54E+07  9.51E+07    12         -         - -   - -         - 1979 Jastrzebski
+ B0179.045   B038  Li6    Fe56   x      Co55    sigc    mon excfun    3.37E+07  9.51E+07     9         -         - -   - -         - 1979 Jastrzebski
+ B0179.046   B038  Li6    Fe56   x      Cr51    sigc    mon excfun    5.65E+07  9.51E+07     5         -         - -   - -         - 1979 Jastrzebski
+ B0179.047   B038  Li6    Fe56   x      V48     sigc    mon excfun    7.20E+07  9.51E+07     3         -         - -   - -         - 1979 Jastrzebski
+ B0179.048   B038  Li6    Fe56   x      Mn54    sig     mon excfun    1.54E+07  9.51E+07    12         -         - -   - -         - 1979 Jastrzebski
+ B0179.049   B038  Li6    Fe54   x      Ni56    sigc    mon excfun    2.56E+07  9.40E+07    10         -         - -   - -         - 1979 Jastrzebski
+ B0179.050   B038  Li6    Fe54   x      Co57    sig     mon excfun    9.80E+06  9.40E+07    12         -         - -   - -         - 1979 Jastrzebski
+ B0179.051   B038  Li6    Fe54   x      Co55    sigc    mon excfun    9.80E+06  9.40E+07    12         -         - -   - -         - 1979 Jastrzebski
+ B0179.052   B038  Li6    Fe54   x      V48     sig     mon excfun    4.46E+07  9.40E+07     5         -         - -   - -         - 1979 Jastrzebski
+ B0179.053   B038  Li6    Fe54   x      Mn52g   sigc    mon excfun    1.68E+07  9.40E+07    11         -         - -   - -         - 1979 Jastrzebski
+ B0179.054   B038  Li6    Fe54   x      Mn52m   sig     mon excfun    1.68E+07  7.04E+07     4         -         - -   - -         - 1979 Jastrzebski
+ B0179.055   B038  Li6    Fe54   x      Cr49    sigc    mon excfun    7.04E+07  9.40E+07     2         -         - -   - -         - 1979 Jastrzebski
+ B0179.056   B038  Li6    Fe54   x      Cr48    sigc    mon excfun    9.40E+07  9.40E+07     1         -         - -   - -         - 1979 Jastrzebski
  B0180.002.1 0000  p      Cs133  x      Xe127g  sigc    mon excfun    3.56E+08  5.88E+08     7         -         - -   - -         - 1979 Peek
  B0180.002.3 0000  p      Cs133  x      Cs127   sigc    mon excfun    5.40E+08  5.40E+08     1         -         - -   - -         - 1979 Peek
  B0180.003.1 0000  p      Cs133  x      Xe125g  sigc    mon excfun    3.57E+08  5.88E+08     7         -         - -   - -         - 1979 Peek

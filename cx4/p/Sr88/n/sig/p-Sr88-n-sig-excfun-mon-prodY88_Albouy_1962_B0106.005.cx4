@@ -1,13 +1,13 @@
 # EXFOR #         : B0106.005  
-# EXFOR Ver.      : 20011220
-# TRANS #         : 0000
+# EXFOR Ver.      : 20260611
+# TRANS #         : B038
 # Author          : G.Albouy et al.
-# Reference       : J.Phys.(Paris) 23 (1962) 1000
+# Reference       : J.Phys.(Paris) 23 (1962) 1000(2)
 # DOI             : N/A
 # Quantity        : 88Sr(p,n)88Y cross section
-# REACTION        : 38-SR-88(P,N)39-Y-88,,SIG,,,EXP
+# REACTION        : 38-SR-88(P,N)39-Y-88,,SIG
 # File ID         : p-Sr88-n-sig-excfun-mon-prodY88_Albouy_1962_b0106.005
-# File created    : 2026-11-25T14:37:57+0000
+# File created    : 2026-12-22T12:16:17+0000
 #
 # npts            : 6           
 # xmin            :   6.9200E+07

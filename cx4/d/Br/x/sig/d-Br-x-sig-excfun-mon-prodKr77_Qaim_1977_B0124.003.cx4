@@ -1,13 +1,13 @@
 # EXFOR #         : B0124.003  
-# EXFOR Ver.      : 20011220
-# TRANS #         : 0000
+# EXFOR Ver.      : 20260720
+# TRANS #         : B038
 # Author          : S.M.Qaim et al.
 # Reference       : Appl.Radiat.Isot. 28 (1977) 947
 # DOI             : 10.1016/0020-708X(77)90059-X
 # Quantity        : natBr(d,x)77Kr independent production cross section
-# REACTION        : 35-BR-0(D,X)36-KR-77,IND,SIG,,,EXP
+# REACTION        : 35-BR-0(D,X)36-KR-77,,SIG
 # File ID         : d-Br-x-sig-excfun-mon-prodKr77_Qaim_1977_b0124.003
-# File created    : 2026-11-25T14:37:57+0000
+# File created    : 2026-12-22T12:16:30+0000
 #
 # npts            : 27          
 # xmin            :   2.4600E+07

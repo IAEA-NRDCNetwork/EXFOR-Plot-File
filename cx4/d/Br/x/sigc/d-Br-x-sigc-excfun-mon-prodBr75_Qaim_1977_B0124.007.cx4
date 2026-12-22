@@ -1,13 +1,13 @@
 # EXFOR #         : B0124.007  
-# EXFOR Ver.      : 20011220
-# TRANS #         : 0000
+# EXFOR Ver.      : 20260720
+# TRANS #         : B038
 # Author          : S.M.Qaim et al.
 # Reference       : Appl.Radiat.Isot. 28 (1977) 947
 # DOI             : 10.1016/0020-708X(77)90059-X
 # Quantity        : natBr(d,x)75Br cumulative production cross section
-# REACTION        : 35-BR-0(D,X)35-BR-75,CUM,SIG,,,EXP
+# REACTION        : 35-BR-0(D,X)35-BR-75,CUM,SIG
 # File ID         : d-Br-x-sigc-excfun-mon-prodBr75_Qaim_1977_b0124.007
-# File created    : 2026-11-25T14:37:57+0000
+# File created    : 2026-12-22T12:16:30+0000
 #
 # npts            : 16          
 # xmin            :   5.4100E+07

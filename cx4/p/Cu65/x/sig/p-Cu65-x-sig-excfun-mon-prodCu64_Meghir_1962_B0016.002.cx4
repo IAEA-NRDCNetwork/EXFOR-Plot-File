@@ -1,13 +1,13 @@
 # EXFOR #         : B0016.002  
-# EXFOR Ver.      : 20211221
-# TRANS #         : B032
+# EXFOR Ver.      : 20260908
+# TRANS #         : B038
 # Author          : S.Meghir
 # Reference       : Thesis  (1962)
 # DOI             : N/A
 # Quantity        : 65Cu(p,x)64Cu independent production cross section
 # REACTION        : 29-CU-65(P,X)29-CU-64,,SIG
 # File ID         : p-Cu65-x-sig-excfun-mon-prodCu64_Meghir_1962_b0016.002
-# File created    : 2026-11-25T14:37:56+0000
+# File created    : 2026-12-22T12:15:16+0000
 #
 # npts            : 12          
 # xmin            :   2.1000E+07

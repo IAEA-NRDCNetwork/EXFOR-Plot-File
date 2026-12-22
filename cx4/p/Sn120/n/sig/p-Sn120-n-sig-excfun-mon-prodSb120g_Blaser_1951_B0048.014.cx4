@@ -1,13 +1,13 @@
 # EXFOR #         : B0048.014  
-# EXFOR Ver.      : 20190120
-# TRANS #         : B029
+# EXFOR Ver.      : 20260721
+# TRANS #         : B038
 # Author          : J.-P.Blaser et al.
 # Reference       : Helv.Phys.Acta 24 (1951) 3
 # DOI             : N/A
 # Quantity        : 120Sn(p,n)120gSb cross section
-# REACTION        : 50-SN-120(P,N)51-SB-120-G,M-,SIG
+# REACTION        : 50-SN-120(P,N)51-SB-120-G,,SIG
 # File ID         : p-Sn120-n-sig-excfun-mon-prodSb120g_Blaser_1951_b0048.014
-# File created    : 2026-11-25T14:37:56+0000
+# File created    : 2026-12-22T12:15:29+0000
 #
 # npts            : 14          
 # xmin            :   3.5600E+06

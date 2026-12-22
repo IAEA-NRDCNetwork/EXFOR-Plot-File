@@ -1,13 +1,13 @@
 # EXFOR #         : B0143.006  
-# EXFOR Ver.      : 20011220
-# TRANS #         : 0000
+# EXFOR Ver.      : 20261003
+# TRANS #         : B038
 # Author          : R.Weinreich et al.
 # Reference       : Appl.Radiat.Isot. 25 (1974) 535
 # DOI             : 10.1016/0020-708X(74)90080-5
 # Quantity        : 127I(d,8n)121Xe cross section
-# REACTION        : 53-I-127(D,8N)54-XE-121,,SIG,,,EXP
+# REACTION        : 53-I-127(D,8N)54-XE-121,,SIG
 # File ID         : d-I127-8n-sig-excfun-mon-prodXe121_Weinreich_1974_b0143.006
-# File created    : 2026-11-25T14:37:57+0000
+# File created    : 2026-12-22T12:16:51+0000
 #
 # npts            : 9           
 # xmin            :   7.5100E+07

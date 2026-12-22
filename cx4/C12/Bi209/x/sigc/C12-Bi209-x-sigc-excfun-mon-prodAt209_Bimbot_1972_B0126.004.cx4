@@ -1,13 +1,13 @@
 # EXFOR #         : B0126.004  
-# EXFOR Ver.      : 20011220
-# TRANS #         : 0000
+# EXFOR Ver.      : 20261005
+# TRANS #         : B038
 # Author          : R.Bimbot et al.
 # Reference       : Nucl.Phys.A 189 (1972) 193
 # DOI             : 10.1016/0375-9474(72)90654-9
 # Quantity        : 209Bi(12C,x)209At cumulative production cross section
-# REACTION        : 83-BI-209(6-C-12,X)85-AT-209,CUM,SIG,,,EXP
+# REACTION        : 83-BI-209(6-C-12,X)85-AT-209,CUM,SIG
 # File ID         : C12-Bi209-x-sigc-excfun-mon-prodAt209_Bimbot_1972_b0126.004
-# File created    : 2026-11-25T14:37:57+0000
+# File created    : 2026-12-22T12:16:34+0000
 #
 # npts            : 12          
 # xmin            :   6.5500E+07

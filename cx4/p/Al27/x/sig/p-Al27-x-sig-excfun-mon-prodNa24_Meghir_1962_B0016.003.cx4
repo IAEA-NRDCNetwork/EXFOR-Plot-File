@@ -1,13 +1,13 @@
 # EXFOR #         : B0016.003  
-# EXFOR Ver.      : 20211221
-# TRANS #         : B032
+# EXFOR Ver.      : 20260908
+# TRANS #         : B038
 # Author          : S.Meghir
 # Reference       : Thesis  (1962)
 # DOI             : N/A
 # Quantity        : 27Al(p,x)24Na independent production cross section
 # REACTION        : 13-AL-27(P,X)11-NA-24,,SIG
 # File ID         : p-Al27-x-sig-excfun-mon-prodNa24_Meghir_1962_b0016.003
-# File created    : 2026-11-25T14:37:56+0000
+# File created    : 2026-12-22T12:15:16+0000
 #
 # npts            : 15          
 # xmin            :   2.7000E+07
